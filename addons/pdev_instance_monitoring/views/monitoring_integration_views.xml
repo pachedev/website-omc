@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_monitoring_integration_list" model="ir.ui.view">
+        <field name="name">pdev.monitoring.integration.list</field>
+        <field name="model">pdev.monitoring.integration</field>
+        <field name="arch" type="xml">
+            <list string="Monitoring tools">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="tool"/>
+                <field name="mode"/>
+                <field name="interval_minutes" optional="hide"/>
+                <field name="last_sent_at"/>
+                <field name="last_result" widget="badge"
+                       decoration-success="last_result == 'success'"
+                       decoration-danger="last_result == 'failure'"/>
+                <field name="last_error" optional="hide"/>
+                <button name="action_send_test" type="object"
+                        string="Send test" icon="fa-paper-plane"
+                        invisible="mode != 'push'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_monitoring_integration_form" model="ir.ui.view">
+        <field name="name">pdev.monitoring.integration.form</field>
+        <field name="model">pdev.monitoring.integration</field>
+        <field name="arch" type="xml">
+            <form string="Monitoring tool">
+                <header>
+                    <button name="action_send_test" type="object"
+                            string="Send test" class="btn-primary"
+                            invisible="mode != 'push'"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="e.g. Uptime Kuma (production)"/></h1>
+                    </div>
+                    <group>
+                        <group string="Tool">
+                            <field name="tool"/>
+                            <field name="mode"/>
+                            <field name="tool_hint" readonly="1" nolabel="1" colspan="2"
+                                   class="text-muted"/>
+                            <field name="active"/>
+                            <field name="config_id" invisible="1"/>
+                        </group>
+                        <group string="Delivery" invisible="mode != 'push'">
+                            <field name="url" placeholder="URL given by the tool"
+                                   required="mode == 'push' and tool != 'custom'"/>
+                            <field name="interval_minutes"/>
+                            <field name="last_sent_at"/>
+                            <field name="last_result"/>
+                            <field name="last_error" invisible="not last_error"/>
+                            <field name="send_count"/>
+                        </group>
+                    </group>
+                    <group string="Custom call" invisible="tool != 'custom'">
+                        <field name="method"/>
+                        <field name="url_template"
+                               placeholder="https://example.com/ping?state={status}&amp;note={msg}"/>
+                        <field name="body_template"
+                               placeholder='{"state": "{status}", "note": "{msg}"}'/>
+                        <div class="text-muted" colspan="2">
+                            <p>Placeholders: <code>{status}</code> up or down ·
+                               <code>{status_raw}</code> ok, degraded or error ·
+                               <code>{msg}</code> failing checks ·
+                               <code>{ping}</code> database time in ms ·
+                               <code>{instance_uuid}</code> · <code>{database}</code>.</p>
+                        </div>
+                    </group>
+                    <div class="text-muted" invisible="mode != 'pull'">
+                        <p>Nothing is sent for this one: the tool asks the health endpoint
+                           on its own schedule. The record is here so you know what is
+                           watching this instance.</p>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_monitoring_integration" model="ir.actions.act_window">
+        <field name="name">Monitoring tools</field>
+        <field name="res_model">pdev.monitoring.integration</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No monitoring tool connected yet
+            </p>
+            <p>
+                Connect one from Monitoring / Configuration, using
+                <strong>Connect a monitoring tool</strong>. Several can coexist,
+                which is what makes swapping tools safe: connect the new one,
+                check it receives, then remove the old one.
+            </p>
+        </field>
+    </record>
+</odoo>

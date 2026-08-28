@@ -1,0 +1,1288 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* pdev_instance_monitoring
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pachedev\n"
+"Language-Team: \n"
+"Language: es_MX\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "%(count)s scheduled actions overdue, the oldest by %(delay)s min"
+msgstr "%(count)s acciones planificadas vencidas, la más vieja por %(delay)s min"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "%(percent)s%% used, %(free)s GB free"
+msgstr "%(percent)s%% usado, %(free)s GB libres"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "%s messages stuck in the queue"
+msgstr "%s mensajes atorados en la cola"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "%s modules left in a pending state"
+msgstr "%s módulos quedaron en estado pendiente"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "%s ms"
+msgstr "%s ms"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__degraded_http_code__200
+msgid "200 OK"
+msgstr "200 OK"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__degraded_http_code__503
+msgid "503 Service Unavailable"
+msgstr "503 Servicio no disponible"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid ""
+"<strong>The tool asks</strong> means it calls this instance every\n"
+"                       minute and reads the answer. It tells you whether the instance is\n"
+"                       healthy."
+msgstr "<strong>Que la herramienta pregunte</strong> significa que llama a esta instancia cada minuto y lee la respuesta. Te dice si la instancia está sana."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid ""
+"<strong>This instance reports</strong> means it calls the tool on a\n"
+"                       schedule. It tells you whether the scheduler is alive — something no\n"
+"                       external check can see — and works even when the tool cannot reach\n"
+"                       the instance."
+msgstr "<strong>Que la instancia reporte</strong> significa que ella llama a la herramienta de forma periódica. Te dice si el planificador está vivo —algo que ninguna revisión externa puede ver— y funciona aunque la herramienta no alcance la instancia."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "A custom push integration needs a URL template."
+msgstr "Una integración push personalizada necesita una plantilla de URL."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__api_key
+msgid "API Key"
+msgstr "API Key"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Accepted status codes"
+msgstr "Códigos de estado aceptados"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Access"
+msgstr "Acceso"
+
+#. module: pdev_instance_monitoring
+#: model:ir.module.category,description:pdev_instance_monitoring.module_category_pdev_monitoring
+msgid "Access to the instance monitoring"
+msgstr "Acceso al monitoreo de la instancia"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__active
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Address and key"
+msgstr "Dirección y clave"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Address to check every 5 minutes"
+msgstr "Dirección a revisar cada 5 minutos"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Address to check every minute"
+msgstr "Dirección a revisar cada minuto"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Advanced"
+msgstr "Avanzado"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__allowed_ips
+msgid "Allowed sources"
+msgstr "Orígenes permitidos"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.actions.act_window,help:pdev_instance_monitoring.action_monitoring_log
+msgid ""
+"An entry appears here every time the instance moves between\n"
+"                healthy, degraded and error. A steady instance leaves this\n"
+"                list empty on purpose."
+msgstr "Aquí aparece una entrada cada vez que la instancia pasa entre sano, degradado y error. Una instancia estable deja esta lista vacía, y así debe ser."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid ""
+"Any tool able to call an HTTP address and read JSON can\n"
+"                                   watch this instance. Use <strong>Connect a monitoring\n"
+"                                   tool</strong> above to get every value ready to paste."
+msgstr "Cualquier herramienta capaz de llamar una dirección HTTP y leer JSON puede vigilar esta instancia. Usa <strong>Conectar herramienta de monitoreo</strong> arriba para obtener todos los valores listos para pegar."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_connect__mode
+msgid ""
+"Asking answers 'is it healthy?'. Reporting answers 'is the scheduler alive?'"
+" and works without exposing the instance. Setting up both is a good idea."
+msgstr "Preguntar responde \"¿está sana?\". Reportar responde \"¿está vivo el planificador?\" y funciona sin exponer la instancia. Configurar ambas es buena idea."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Attachments"
+msgstr "Archivos adjuntos"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_filestore
+msgid "Attachments (filestore)"
+msgstr "Archivos adjuntos (filestore)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__betterstack
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__betterstack
+msgid "Better Stack"
+msgstr "Better Stack"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__body_template
+msgid "Body template"
+msgstr "Plantilla del cuerpo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_updates
+msgid "Catches modules left half installed or half upgraded."
+msgstr "Detecta módulos que quedaron a medio instalar o a medio actualizar."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_mail_queue
+msgid ""
+"Catches outgoing mail piling up. Confirms the scheduler from the business "
+"side. Needs the Discuss module."
+msgstr "Detecta correo saliente acumulado. Confirma el planificador desde el lado del negocio. Requiere el módulo Discuss."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Cheap: one query. Answers whether the instance is alive."
+msgstr "Barato: una consulta. Responde si la instancia está viva."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Check failed: %s"
+msgstr "El check falló: %s"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Check now"
+msgstr "Revisar ahora"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__health_checked_at
+msgid "Checked at"
+msgstr "Revisado el"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__health_report
+msgid "Checks"
+msgstr "Checks"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__state__choose
+msgid "Choose"
+msgstr "Elegir"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid "Close"
+msgstr "Cerrar"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__allowed_ips
+msgid ""
+"Comma separated list of IPs or CIDR ranges. Empty means any source with a "
+"valid key. Behind a reverse proxy the address comes from a header a client "
+"can forge, so never rely on this as the only barrier: the API key is what "
+"protects the endpoint."
+msgstr "Lista de IPs o rangos CIDR separados por coma. Vacío significa cualquier origen con una clave válida. Detrás de un proxy inverso la dirección viene de un encabezado que el cliente puede falsificar, así que nunca dependas solo de esto: lo que protege el endpoint es la API Key."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__config_id
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__config_id
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__config_id
+#: model:ir.ui.menu,name:pdev_instance_monitoring.menu_pdev_monitoring_config
+msgid "Configuration"
+msgstr "Configuración"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid "Connect"
+msgstr "Conectar"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.actions.act_window,name:pdev_instance_monitoring.action_monitoring_connect
+#: model:ir.model,name:pdev_instance_monitoring.model_pdev_monitoring_connect
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid "Connect a monitoring tool"
+msgstr "Conectar herramienta de monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.actions.act_window,help:pdev_instance_monitoring.action_monitoring_integration
+msgid ""
+"Connect one from Monitoring / Configuration, using\n"
+"                <strong>Connect a monitoring tool</strong>. Several can coexist,\n"
+"                which is what makes swapping tools safe: connect the new one,\n"
+"                check it receives, then remove the old one."
+msgstr "Conecta una desde Monitoreo / Configuración, con <strong>Conectar herramienta de monitoreo</strong>. Pueden coexistir varias, y eso es lo que hace seguro el cambio de herramienta: conectas la nueva, verificas que recibe, y quitas la vieja."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Connect the tool first."
+msgstr "Conecta primero la herramienta."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Connected tools"
+msgstr "Herramientas conectadas"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Connection"
+msgstr "Conexión"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "Could not deliver: %s"
+msgstr "No se pudo entregar: %s"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Could not read disk usage: %s"
+msgstr "No se pudo leer el uso de disco: %s"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Create a check in %s and paste these values."
+msgstr "Crea una revisión en %s y pega estos valores."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__create_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__create_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__create_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__create_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__create_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__create_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__cronitor
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__cronitor
+msgid "Cronitor"
+msgstr "Cronitor"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__health_status
+msgid "Current status"
+msgstr "Estado actual"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__custom
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__custom
+msgid "Custom"
+msgstr "Personalizado"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "Custom call"
+msgstr "Llamada personalizada"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Danger zone"
+msgstr "Zona de riesgo"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_db
+msgid "Database"
+msgstr "Base de datos"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__health_status__degraded
+msgid "Degraded"
+msgstr "Degradado"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__last_result__success
+msgid "Delivered"
+msgstr "Entregado"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "Delivery"
+msgstr "Entrega"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__detail
+msgid "Detail"
+msgstr "Detalle"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__mode
+msgid "Direction"
+msgstr "Dirección"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Directory could not be resolved"
+msgstr "No se pudo resolver el directorio"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Directory does not exist: %s"
+msgstr "El directorio no existe: %s"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Discuss is not installed"
+msgstr "Discuss no está instalado"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_disk
+msgid "Disk space"
+msgstr "Espacio en disco"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__display_name
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__display_name
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__display_name
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid ""
+"Empty means no monitoring tool has asked yet. An old date\n"
+"                                   means the tool stopped asking — worth checking on its\n"
+"                                   side, not on this one."
+msgstr "Vacío significa que ninguna herramienta ha preguntado todavía. Una fecha vieja significa que la herramienta dejó de preguntar — conviene revisarla a ella, no a esta instancia."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Enabled checks"
+msgstr "Checks habilitados"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Endpoint behaviour"
+msgstr "Comportamiento del endpoint"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__health_status__error
+msgid "Error"
+msgstr "Error"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Every %s minutes, as long as the scheduler is alive."
+msgstr "Cada %s minutos, mientras el planificador esté vivo."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__disk_crit_percent
+msgid "Fail when disk goes over (%)"
+msgstr "Fallar cuando el disco pase de (%)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__last_result__failure
+msgid "Failed"
+msgstr "Falló"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_disk
+msgid ""
+"Free space on the partition holding the attachments. Catches an instance "
+"about to run out of room."
+msgstr "Espacio libre en la partición donde viven los archivos adjuntos. Detecta una instancia a punto de quedarse sin lugar."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__payload_detail__full
+msgid "Full"
+msgstr "Completo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__method__get
+msgid "GET"
+msgstr "GET"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__webhook
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__webhook
+msgid "Generic webhook (JSON)"
+msgstr "Webhook genérico (JSON)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__cron_max_delay_minutes
+msgid ""
+"Grace period before an overdue scheduled action is reported. It is not how "
+"often actions must run: an instance whose most frequent action is daily "
+"stays healthy as long as nothing is past its due date."
+msgstr "Periodo de gracia antes de reportar una acción planificada vencida. No es cada cuánto deben correr las acciones: una instancia cuya acción más frecuente es diaria sigue sana mientras nada esté vencido."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__degraded_http_code
+msgid "HTTP code when unhealthy"
+msgstr "Código HTTP cuando no está sana"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Header to send"
+msgstr "Encabezado a enviar"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Health"
+msgstr "Salud"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__healthchecks
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__healthchecks
+msgid "Healthchecks.io"
+msgstr "Healthchecks.io"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__health_status__ok
+msgid "Healthy"
+msgstr "Sana"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "Heartbeat delivered to %s."
+msgstr "Latido entregado a %s."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__tool_hint
+msgid "Hint"
+msgstr "Pista"
+
+#. module: pdev_instance_monitoring
+#: model:ir.ui.menu,name:pdev_instance_monitoring.menu_pdev_monitoring_log
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "History"
+msgstr "Historial"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__mode
+msgid "How do they talk?"
+msgstr "¿Cómo se comunican?"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__cache_seconds
+msgid ""
+"How long a report is reused before the checks run again. Applies per worker "
+"process."
+msgstr "Cuánto tiempo se reutiliza un reporte antes de volver a correr los checks. Aplica por proceso worker."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__internal_base_url
+msgid ""
+"How the monitoring tool reaches this instance from inside your network, for "
+"example http://my-project-odoo19:8069. Leave empty to use the public address"
+" of the instance."
+msgstr "Cómo alcanza la herramienta de monitoreo a esta instancia desde dentro de tu red, por ejemplo http://mi-proyecto-odoo19:8069. Vacío usa la dirección pública de la instancia."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__id
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__id
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__id
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__id
+msgid "ID"
+msgstr "ID"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid ""
+"If it stops, the heartbeat stops and the tool raises the alarm. No external "
+"check can see that."
+msgstr "Si se detiene, el latido se detiene y la herramienta da la alarma. Ninguna revisión externa puede ver eso."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "If your tool reads JSON instead"
+msgstr "Si tu herramienta lee JSON"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__instance_uuid
+msgid "Instance UUID"
+msgstr "UUID de la instancia"
+
+#. module: pdev_instance_monitoring
+#: model:ir.actions.act_window,name:pdev_instance_monitoring.action_instance_monitoring
+#: model:ir.module.category,name:pdev_instance_monitoring.module_category_pdev_monitoring
+#: model:res.groups.privilege,name:pdev_instance_monitoring.res_groups_privilege_pdev_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Instance monitoring"
+msgstr "Monitoreo de la instancia"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model,name:pdev_instance_monitoring.model_pdev_instance_monitoring
+msgid "Instance monitoring configuration"
+msgstr "Configuración de monitoreo de la instancia"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model,name:pdev_instance_monitoring.model_pdev_instance_monitoring_log
+msgid "Instance monitoring history"
+msgstr "Historial de monitoreo de la instancia"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__instructions
+msgid "Instructions"
+msgstr "Instrucciones"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__integration_id
+msgid "Integration"
+msgstr "Integración"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__internal_base_url
+msgid "Internal address"
+msgstr "Dirección interna"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__log_retention_days
+msgid "Keep history (days)"
+msgstr "Conservar historial (días)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_integration__interval_minutes
+msgid ""
+"Keep it well below the interval the tool expects, so a single missed send "
+"does not raise a false alarm."
+msgstr "Mantenlo bien por debajo del intervalo que espera la herramienta, para que un envío perdido no dispare una falsa alarma."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__api_key
+msgid "Key authenticating the requests to the monitoring endpoint."
+msgstr "Clave que autentica las peticiones al endpoint de monitoreo."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__write_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__write_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__write_uid
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__write_uid
+msgid "Last Updated by"
+msgstr "Última modificación por"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__write_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__write_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__write_date
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__write_date
+msgid "Last Updated on"
+msgstr "Última modificación el"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__last_error
+msgid "Last error"
+msgstr "Último error"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Last external probe"
+msgstr "Última sonda externa"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__last_probe_at
+msgid "Last probe"
+msgstr "Última sonda"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__last_probe_ip
+msgid "Last probe from"
+msgstr "Última sonda desde"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__last_probe_status
+msgid "Last probe status"
+msgstr "Estado de la última sonda"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__last_result
+msgid "Last result"
+msgstr "Último resultado"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Last run %s min ago"
+msgstr "Última ejecución hace %s min"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__last_sent_at
+msgid "Last sent"
+msgstr "Último envío"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Limits"
+msgstr "Límites"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_cron
+msgid ""
+"Looks for scheduled actions past their due date. Catches a dead scheduler, "
+"which no external check can see from the outside."
+msgstr "Busca acciones planificadas que ya pasaron su fecha de ejecución. Detecta un planificador muerto, que no se ve desde afuera."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_mail_queue
+msgid "Mail queue"
+msgstr "Cola de correo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__rate_limit_per_minute
+msgid "Max requests per minute"
+msgstr "Máximo de peticiones por minuto"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__method
+msgid "Method"
+msgstr "Método"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_instance_monitoring__payload_detail__minimal
+msgid "Minimal"
+msgstr "Mínimo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__payload_detail
+msgid ""
+"Minimal hides versions, sizes and messages. The endpoint is publicly "
+"reachable, so it doubles as an information surface."
+msgstr "Mínimo oculta versiones, tamaños y mensajes. El endpoint es alcanzable públicamente, así que también es una superficie de información."
+
+#. module: pdev_instance_monitoring
+#: model:ir.ui.menu,name:pdev_instance_monitoring.menu_pdev_monitoring_root
+msgid "Monitoring"
+msgstr "Monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model:res.groups,name:pdev_instance_monitoring.group_pdev_instance_monitoring_manager
+msgid "Monitoring administrator"
+msgstr "Administrador de monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model,name:pdev_instance_monitoring.model_pdev_monitoring_integration
+msgid "Monitoring integration"
+msgstr "Integración de monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "Monitoring tool"
+msgstr "Herramienta de monitoreo"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.actions.act_window,name:pdev_instance_monitoring.action_monitoring_integration
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__integration_ids
+#: model:ir.ui.menu,name:pdev_instance_monitoring.menu_pdev_monitoring_integration
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_list
+msgid "Monitoring tools"
+msgstr "Herramientas de monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model:res.groups,name:pdev_instance_monitoring.group_pdev_instance_monitoring_user
+msgid "Monitoring user"
+msgstr "Usuario de monitoreo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.actions.server,name:pdev_instance_monitoring.cron_gc_logs_ir_actions_server
+msgid "Monitoring: clean up history"
+msgstr "Monitoreo: limpiar historial"
+
+#. module: pdev_instance_monitoring
+#: model:ir.actions.server,name:pdev_instance_monitoring.cron_push_heartbeat_ir_actions_server
+msgid "Monitoring: push heartbeat"
+msgstr "Monitoreo: enviar latido"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__name
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__name
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "No URL configured."
+msgstr "No hay URL configurada."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "No check is enabled."
+msgstr "No hay ningún check habilitado."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.actions.act_window,help:pdev_instance_monitoring.action_monitoring_integration
+msgid "No monitoring tool connected yet"
+msgstr "Aún no hay ninguna herramienta de monitoreo conectada"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.actions.act_window,help:pdev_instance_monitoring.action_monitoring_log
+msgid "No status change recorded yet"
+msgstr "Aún no se registra ningún cambio de estado"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_search
+msgid "Not healthy"
+msgstr "No sano"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Not writable: %s"
+msgstr "No se puede escribir: %s"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Nothing has run yet, nothing overdue"
+msgstr "Nada ha corrido todavía, nada vencido"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid ""
+"Nothing here is specific to one product: it is plain HTTP and JSON. Changing"
+" tools later means connecting the new one and removing this one."
+msgstr "Nada de esto es específico de un producto: es HTTP y JSON simples. Cambiar de herramienta después es conectar la nueva y quitar esta."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid ""
+"Nothing is sent for this one: the tool asks the health endpoint\n"
+"                           on its own schedule. The record is here so you know what is\n"
+"                           watching this instance."
+msgstr "Para esta no se envía nada: la herramienta consulta el endpoint de salud por su cuenta. El registro está aquí para que sepas qué está vigilando esta instancia."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid ""
+"One check over its warning limit leaves the instance\n"
+"                                   <strong>degraded</strong>; one failure leaves it\n"
+"                                   <strong>error</strong>. Both are reported as unhealthy\n"
+"                                   to whatever tool is watching."
+msgstr "Un check por encima de su límite de advertencia deja la instancia <strong>degradada</strong>; una falla la deja en <strong>error</strong>. Ambos se reportan como no sana a la herramienta que esté vigilando."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_connect__url
+msgid ""
+"Only needed when this instance reports: the tool gives you a URL to call."
+msgstr "Solo hace falta cuando la instancia reporta: la herramienta te da una URL que llamar."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Only one monitoring configuration can exist in an instance."
+msgstr "Solo puede existir una configuración de monitoreo en una instancia."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_integration__body_template
+msgid "Optional JSON body. Same placeholders as the URL template."
+msgstr "Cuerpo JSON opcional. Mismos marcadores que la plantilla de URL."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__method__post
+msgid "POST"
+msgstr "POST"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "Paste the URL given by %s to send heartbeats."
+msgstr "Pega la URL que te dio %s para enviar latidos."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Paste the URL the tool gave you, or choose the other direction."
+msgstr "Pega la URL que te dio la herramienta, o elige la otra dirección."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__payload_detail
+msgid "Payload detail"
+msgstr "Detalle del payload"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_updates
+msgid "Pending updates"
+msgstr "Actualizaciones pendientes"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid ""
+"Per check: $.checks.cron.status, $.checks.disk.status, and so on. Then "
+"accept 200-599, or the unhealthy code alone would take every one of those "
+"checks down at once."
+msgstr "Por check: $.checks.cron.status, $.checks.disk.status, y así. En ese caso acepta 200-599, o el código de no sana tumbaría de golpe todos esos checks."
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid ""
+"Placeholders: <code>{status}</code> up or down ·\n"
+"                               <code>{status_raw}</code> ok, degraded or error ·\n"
+"                               <code>{msg}</code> failing checks ·\n"
+"                               <code>{ping}</code> database time in ms ·\n"
+"                               <code>{instance_uuid}</code> · <code>{database}</code>."
+msgstr "Marcadores: <code>{status}</code> up o down · <code>{status_raw}</code> ok, degraded o error · <code>{msg}</code> checks en falla · <code>{ping}</code> tiempo de base de datos en ms · <code>{instance_uuid}</code> · <code>{database}</code>."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_integration__url_template
+msgid ""
+"Placeholders: {status} up/down, {status_raw} ok/degraded/error, {msg}, "
+"{ping}, {instance_uuid}, {database}."
+msgstr "Marcadores: {status} up/down, {status_raw} ok/degraded/error, {msg}, {ping}, {instance_uuid}, {database}."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__previous_status
+msgid "Previous status"
+msgstr "Estado anterior"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__probe_count
+msgid "Probes"
+msgstr "Sondas"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "Query took %s ms"
+msgstr "La consulta tomó %s ms"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__state__done
+msgid "Ready"
+msgstr "Listo"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Regenerate API Key"
+msgstr "Regenerar API Key"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid ""
+"Regenerate the API Key? Every connected tool will fail until its key is "
+"updated."
+msgstr "¿Regenerar la API Key? Toda herramienta conectada fallará hasta que se actualice su clave."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__cron_max_delay_minutes
+msgid "Report an action overdue after (min)"
+msgstr "Reportar una acción vencida después de (min)"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_list
+msgid "Reported by"
+msgstr "Reportado por"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Reporting to"
+msgstr "Reportando a"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__rate_limit_per_minute
+msgid ""
+"Requests allowed per source per minute before answering 429. Counted per "
+"worker process, so it slows down hammering rather than enforcing an exact "
+"quota."
+msgstr "Peticiones permitidas por origen por minuto antes de responder 429. Se cuentan por proceso worker, así que encarece el martilleo en vez de imponer una cuota exacta."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__cache_seconds
+msgid "Reuse results for (s)"
+msgstr "Reutilizar resultados por (s)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_db
+msgid ""
+"Runs a trivial query and measures how long it takes. Catches a database that"
+" is down or saturated."
+msgstr "Corre una consulta trivial y mide cuánto tarda. Detecta una base de datos caída o saturada."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Runs every enabled check. Answers whether it is healthy."
+msgstr "Corre todos los checks habilitados. Responde si está sana."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_sessions
+msgid ""
+"Same write test on the session directory. Catches a broken login on an "
+"instance that still answers HTTP normally."
+msgstr "La misma prueba de escritura en el directorio de sesiones. Detecta un login roto en una instancia que sigue respondiendo HTTP con normalidad."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_cron
+msgid "Scheduled actions"
+msgstr "Acciones planificadas"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__interval_minutes
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__interval_minutes
+msgid "Send every (min)"
+msgstr "Enviar cada (min)"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_list
+msgid "Send test"
+msgstr "Enviar prueba"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+msgid "Send test now"
+msgstr "Enviar prueba ahora"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__send_count
+msgid "Sends"
+msgstr "Envíos"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__check_sessions
+msgid "Sessions"
+msgstr "Sesiones"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Some tools ask for it as a JSON object: {\"X-API-KEY\": \"%s\"}"
+msgstr "Algunas herramientas la piden como objeto JSON: {\"X-API-KEY\": \"%s\"}"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__source_ip
+msgid "Source"
+msgstr "Origen"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__state
+msgid "State"
+msgstr "Estado"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring_log__status
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_search
+msgid "Status"
+msgstr "Estado"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__log_retention_days
+msgid "Status changes older than this are deleted by a scheduled action."
+msgstr "Los cambios de estado más viejos que esto se eliminan con una acción planificada."
+
+#. module: pdev_instance_monitoring
+#: model:ir.actions.act_window,name:pdev_instance_monitoring.action_monitoring_log
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_list
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_search
+msgid "Status history"
+msgstr "Historial de estados"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.constraint,message:pdev_instance_monitoring.constraint_pdev_instance_monitoring_api_key_uniq
+msgid "The API Key must be unique."
+msgstr "La API Key debe ser única."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "The body template is not valid JSON once filled in: %s"
+msgstr "La plantilla del cuerpo no es JSON válido una vez rellenada: %s"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid ""
+"The endpoint answers <code>200</code> healthy,\n"
+"                                   <code>401</code> bad key, <code>429</code> too many\n"
+"                                   requests, and the code configured above when unhealthy.\n"
+"                                   Only status changes are recorded under History, never\n"
+"                                   every probe."
+msgstr "El endpoint responde <code>200</code> sana, <code>401</code> clave inválida, <code>429</code> demasiadas peticiones, y el código configurado arriba cuando no está sana. Solo se registran los cambios de estado en Historial, nunca cada sonda."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.constraint,message:pdev_instance_monitoring.constraint_pdev_instance_monitoring_instance_uuid_uniq
+msgid "The instance UUID must be unique."
+msgstr "El UUID de la instancia debe ser único."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "The scheduler is running"
+msgstr "El planificador está corriendo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__mode__pull
+msgid "The tool asks (pull)"
+msgstr "La herramienta pregunta (pull)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__mode__pull
+msgid "The tool asks this instance (recommended)"
+msgstr "La herramienta pregunta a esta instancia (recomendado)"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid ""
+"These addresses come from the public URL of this instance (%s). If your "
+"monitoring tool runs somewhere else, fill in \"Internal address\" under "
+"Connection and open this again."
+msgstr "Estas direcciones vienen de la URL pública de esta instancia (%s). Si tu herramienta de monitoreo corre en otro lado, llena \"Dirección interna\" en Conexión y vuelve a abrir esto."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__mode__push
+msgid "This instance reports (push)"
+msgstr "La instancia reporta (push)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__mode__push
+msgid "This instance reports to the tool"
+msgstr "Esta instancia reporta a la herramienta"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "This instance will now report to %s on its own."
+msgstr "Esta instancia ahora reportará a %s por su cuenta."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/monitoring_integration.py:0
+msgid "This integration is pull based: the tool asks, nothing is sent."
+msgstr "Esta integración es de tipo pull: la herramienta pregunta, no se envía nada."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__tool
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "Tool"
+msgstr "Herramienta"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__tool_hint
+msgid "Tool Hint"
+msgstr "Pista de la herramienta"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__integration_count
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "Tools"
+msgstr "Herramientas"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__url
+msgid "URL"
+msgstr "URL"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__url
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_connect_form
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "URL given by the tool"
+msgstr "URL que te dio la herramienta"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_integration__url_template
+msgid "URL template"
+msgstr "Plantilla de URL"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__active
+msgid "Unchecking this disables the endpoint: every request is rejected."
+msgstr "Desmarcar esto desactiva el endpoint: se rechaza toda petición."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "Unhealthy answers %(code)s, which %(effect)s."
+msgstr "Cuando no está sana responde %(code)s, que %(effect)s."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__instance_uuid
+msgid "Unique identifier of this instance, generated on install."
+msgstr "Identificador único de esta instancia, generado al instalar."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_connect__tool__kuma
+#: model:ir.model.fields.selection,name:pdev_instance_monitoring.selection__pdev_monitoring_integration__tool__kuma
+msgid "Uptime Kuma"
+msgstr "Uptime Kuma"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__db_warn_ms
+msgid "Warn when a query takes over (ms)"
+msgstr "Avisar cuando una consulta pase de (ms)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__disk_warn_percent
+msgid "Warn when disk goes over (%)"
+msgstr "Avisar cuando el disco pase de (%)"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_instance_monitoring__mail_queue_max_age_minutes
+msgid "Warn when mail waits over (min)"
+msgstr "Avisar cuando el correo espere más de (min)"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "What it proves"
+msgstr "Qué prueba"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "What to check"
+msgstr "Qué revisar"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_log_list
+msgid "When"
+msgstr "Cuándo"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_monitoring_integration__url
+msgid "Where the heartbeat is sent. Copied from the monitoring tool."
+msgstr "A dónde se envía el latido. Copiada de la herramienta de monitoreo."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,field_description:pdev_instance_monitoring.field_pdev_monitoring_connect__tool
+msgid "Which tool do you use?"
+msgstr "¿Qué herramienta usas?"
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__degraded_http_code
+msgid ""
+"With 503 a plain HTTP check already marks the instance down. With 200 the "
+"status only travels in the body, and the tool has to inspect it with a JSON "
+"query."
+msgstr "Con 503 una revisión HTTP simple ya marca la instancia como caída. Con 200 el estado solo viaja en el cuerpo, y la herramienta tiene que inspeccionarlo con una consulta JSON."
+
+#. module: pdev_instance_monitoring
+#: model:ir.model.fields,help:pdev_instance_monitoring.field_pdev_instance_monitoring__check_filestore
+msgid ""
+"Writes and deletes a temporary file where attachments live. Catches a volume"
+" that is missing or mounted read-only."
+msgstr "Escribe y borra un archivo temporal donde viven los archivos adjuntos. Detecta un volumen ausente o montado en solo lectura."
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/models/instance_monitoring.py:0
+msgid "config_id"
+msgstr "config_id"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "e.g. Uptime Kuma (production)"
+msgstr "p. ej. Uptime Kuma (producción)"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_instance_monitoring_form
+msgid "http://my-project-odoo19:8069"
+msgstr "http://mi-proyecto-odoo19:8069"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "https://example.com/ping?state={status}&note={msg}"
+msgstr "https://example.com/ping?state={status}&note={msg}"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "marks the instance down"
+msgstr "marca la instancia como caída"
+
+#. module: pdev_instance_monitoring
+#. odoo-python
+#: code:addons/pdev_instance_monitoring/wizard/connect_wizard.py:0
+msgid "only visible in the body"
+msgstr "solo visible en el cuerpo"
+
+#. module: pdev_instance_monitoring
+#: model_terms:ir.ui.view,arch_db:pdev_instance_monitoring.view_monitoring_integration_form
+msgid "{\"state\": \"{status}\", \"note\": \"{msg}\"}"
+msgstr "{\"state\": \"{status}\", \"note\": \"{msg}\"}"

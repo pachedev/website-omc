@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_monitoring_connect_form" model="ir.ui.view">
+        <field name="name">pdev.monitoring.connect.form</field>
+        <field name="model">pdev.monitoring.connect</field>
+        <field name="arch" type="xml">
+            <form string="Connect a monitoring tool">
+                <field name="state" invisible="1"/>
+                <field name="config_id" invisible="1"/>
+                <field name="integration_id" invisible="1"/>
+
+                <!-- Step 1: what and how -->
+                <group invisible="state != 'choose'">
+                    <group>
+                        <field name="tool"/>
+                        <field name="tool_hint" nolabel="1" colspan="2" class="text-muted"
+                               readonly="1"/>
+                        <field name="mode" widget="radio"/>
+                        <field name="name"/>
+                    </group>
+                    <group invisible="mode != 'push'">
+                        <field name="url" required="mode == 'push'"
+                               placeholder="URL given by the tool"/>
+                        <field name="interval_minutes"/>
+                    </group>
+                </group>
+                <div class="text-muted" invisible="state != 'choose'">
+                    <p><strong>The tool asks</strong> means it calls this instance every
+                       minute and reads the answer. It tells you whether the instance is
+                       healthy.</p>
+                    <p><strong>This instance reports</strong> means it calls the tool on a
+                       schedule. It tells you whether the scheduler is alive — something no
+                       external check can see — and works even when the tool cannot reach
+                       the instance.</p>
+                </div>
+
+                <!-- Step 2: everything ready to paste -->
+                <div invisible="state != 'done'">
+                    <field name="instructions" nolabel="1" readonly="1"/>
+                </div>
+
+                <footer>
+                    <button name="action_connect" type="object" string="Connect"
+                            class="btn-primary" invisible="state != 'choose'"/>
+                    <button name="action_send_test" type="object" string="Send test now"
+                            class="btn-primary"
+                            invisible="state != 'done' or mode != 'push'"/>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_monitoring_connect" model="ir.actions.act_window">
+        <field name="name">Connect a monitoring tool</field>
+        <field name="res_model">pdev.monitoring.connect</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
