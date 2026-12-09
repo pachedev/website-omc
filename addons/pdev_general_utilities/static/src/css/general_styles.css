@@ -1,6 +1,56 @@
-.o_required_modifier.o_input,
-.o_required_modifier .o_input {
-	background-color: #e1e1ff !important;
+/* Campos requeridos editables: se pintan de color para distinguirlos.
+   Aplica a todos los tipos de campo y solo cuando se pueden editar
+   (no a los de solo lectura). Mismo archivo para Odoo 19 y 20. */
+:root {
+	--pdev-required-bg: #e1e1ff;
+	--pdev-required-border: #a9a9e8;
+}
+
+/* Entradas de texto, números, fechas, many2one, selección y etiquetas */
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier).o_input,
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier) .o_input,
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier) select,
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier) textarea {
+	background-color: var(--pdev-required-bg) !important;
+}
+
+/* HTML: color en el área editable y alto mínimo para que no se colapse vacío */
+.o_field_html.o_required_modifier:not(.o_readonly_modifier) .odoo-editor-editable {
+	background-color: var(--pdev-required-bg) !important;
+	min-height: 120px;
+	padding: 0.25rem 0.5rem;
+}
+
+/* Imagen y archivos: fondo con un margen de color que no cambia el tamaño.
+   Radios, selectores segmentados, casillas, interruptores y prioridad no se
+   pintan: siempre tienen un valor, no hay nada que llenar. */
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier):is(
+	.o_field_image,
+	.o_field_contact_image,
+	.o_field_binary,
+	.o_field_pdf_viewer
+) {
+	background-color: var(--pdev-required-bg);
+	box-shadow: 0 0 0 4px var(--pdev-required-bg);
+	border-radius: 2px;
+	width: fit-content;
+}
+
+/* Listas de líneas (one2many / many2many) requeridas: barra lateral de color */
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier) .o_field_x2many {
+	position: relative;
+}
+
+.o_field_widget.o_required_modifier:not(.o_readonly_modifier) .o_field_x2many::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	width: 4px;
+	background-color: var(--pdev-required-border);
+	z-index: 3;
+	pointer-events: none;
 }
 
 /* Fix for Odoo error Real-time connection lost when workers are not defined*/
