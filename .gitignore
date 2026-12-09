@@ -94,3 +94,6 @@ yarn-error.log*
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# Wheel cache built by `cache-pip-wheels` for this host's image and architecture.
+etc/pip-wheels/

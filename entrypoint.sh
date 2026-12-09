@@ -19,35 +19,50 @@ if [ -n "${ODOO_ADMIN_PASSWD}" ]; then
 fi
 export ODOO_RC
 
-# Install the project's extra Python dependencies, if any
-if [ -f /etc/odoo/requirements.txt ]; then
-    pip3 install -r /etc/odoo/requirements.txt
+# Install the project's extra Python dependencies, if any.
+# etc/pip-wheels/ (filled by `cache-pip-wheels`) holds a wheel for every package
+# of requirements.txt built for this exact image. With it the container starts
+# without internet and a rollback reinstalls the same versions. If the cache is
+# missing or incomplete, pip falls back to the package index.
+REQS=/etc/odoo/requirements.txt
+WHEELS=/etc/odoo/pip-wheels
+if [ -f "$REQS" ] && grep -qvE '^[[:space:]]*(#|$)' "$REQS"; then
+    if ls "$WHEELS"/*.whl >/dev/null 2>&1 \
+        && pip3 install --quiet --no-index --find-links "$WHEELS" -r "$REQS"; then
+        echo "requirements.txt installed from the local wheel cache."
+    else
+        pip3 install -r "$REQS"
+    fi
 fi
 
-# Odoo 12-14 images are based on Debian Buster (EOL). Its repositories are gone
-# from deb.debian.org, so they are redirected to archive.debian.org before any
-# apt-get call.
-if grep -q "buster" /etc/apt/sources.list 2>/dev/null; then
-    sed -i \
-        -e 's|http://deb.debian.org/debian buster |http://archive.debian.org/debian buster |g' \
-        -e 's|http://deb.debian.org/debian-security|http://archive.debian.org/debian-security|g' \
-        -e 's|http://security.debian.org/debian-security|http://archive.debian.org/debian-security|g' \
-        /etc/apt/sources.list
-    sed -i '/buster-updates/d' /etc/apt/sources.list
+# Optional system packages, one per line in etc/apt-packages.txt (e.g. unixodbc).
+# Installed only when one is missing, i.e. once per new container; a restart
+# does not repeat it. Non-fatal: Odoo starts even if apt cannot be reached.
+# Log rotation is NOT done here: the host rotates logs/ (see install.sh), so the
+# image needs neither cron nor logrotate and starts without apt.
+APT_LIST=/etc/odoo/apt-packages.txt
+if [ -f "$APT_LIST" ]; then
+    APT_PKGS=$(grep -vE '^[[:space:]]*(#|$)' "$APT_LIST" | tr -s '[:space:]' ' ')
+    APT_MISSING=""
+    for pkg in $APT_PKGS; do
+        dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null | grep -q "install ok installed" \
+            || APT_MISSING="$APT_MISSING $pkg"
+    done
+    if [ -n "$APT_MISSING" ]; then
+        # Odoo 12-14 images are based on Debian Buster (EOL): its repositories
+        # moved to archive.debian.org.
+        if grep -q "buster" /etc/apt/sources.list 2>/dev/null; then
+            sed -i \
+                -e 's|http://deb.debian.org/debian buster |http://archive.debian.org/debian buster |g' \
+                -e 's|http://deb.debian.org/debian-security|http://archive.debian.org/debian-security|g' \
+                -e 's|http://security.debian.org/debian-security|http://archive.debian.org/debian-security|g' \
+                /etc/apt/sources.list
+            sed -i '/buster-updates/d' /etc/apt/sources.list
+        fi
+        echo "Installing system packages:$APT_MISSING"
+        apt-get update -qq && apt-get install -y -qq --no-install-recommends $APT_MISSING || true
+    fi
 fi
-
-# Install logrotate and cron if they are missing
-if ! command -v logrotate &>/dev/null || ! command -v cron &>/dev/null; then
-    apt-get update -qq && apt-get install -y -qq --no-install-recommends logrotate cron || true
-fi
-
-# Apply the logrotate configuration if one was provided
-if [ -f /etc/odoo/logrotate ]; then
-    cp /etc/odoo/logrotate /etc/logrotate.d/odoo
-fi
-
-# Start cron for logrotate. Non-fatal: some images do not ship it.
-command -v cron &>/dev/null && cron || true
 
 DB_ARGS=()
 function check_config() {
