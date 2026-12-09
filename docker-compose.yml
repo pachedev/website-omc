@@ -1,7 +1,7 @@
 services:
 
   odoo19:
-    image: odoo:19
+    image: ${ODOO_IMAGE:?ODOO_IMAGE is not set in .env}
     container_name: odoo-mobile-client-odoo19
     user: root
     restart: unless-stopped
