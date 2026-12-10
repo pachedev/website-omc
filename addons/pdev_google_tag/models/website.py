@@ -1,5 +1,5 @@
 # Copyright © Pachedev (https://pachedev.com)
-# License OPL-1 (https://www.odoo.com/documentation/19.0/legal/licenses.html).
+# Software privado de uso interno; ver LICENSE.
 
 from odoo import fields, models
 

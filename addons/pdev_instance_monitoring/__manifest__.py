@@ -35,7 +35,7 @@ tool of your choice.
     "support": "contact@pachedev.com",
     "category": "Administration",
     "version": "19.0.3.0.0",
-    "license": "LGPL-3",
+    "license": "Other proprietary",
     "depends": ["base"],
     "data": [
         "security/security.xml",
