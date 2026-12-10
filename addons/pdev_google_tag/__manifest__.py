@@ -1,5 +1,5 @@
 # Copyright © Pachedev (https://pachedev.com)
-# Software privado de uso interno; ver LICENSE.
+# License OPL-1 (https://www.odoo.com/documentation/master/legal/licenses.html#odoo-apps).
 
 {
     'name': 'Google Tag Manager',
@@ -7,7 +7,7 @@
     'category': 'Website',
     'author': 'Pachedev',
     'website': 'https://pachedev.com',
-    'license': 'Other proprietary',
+    'license': 'OPL-1',
     'summary': 'Google Tag Manager - GTM script',
     'images': ['static/description/icon.png'],
     'depends': [
