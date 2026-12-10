@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
-  <title id="title">Odoo Mobile Client</title>
-  <desc id="desc">White OMC monogram with smile</desc>
-  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="100" d="M455 610V420c0-60 38-107 85-107s85 47 85 107v190M625 420c0-60 38-107 85-107s85 47 85 107v190"/>
-  <path fill="#fff" fill-rule="evenodd" d="M273 263c-110 0-199 89-199 199s89 199 199 199 199-89 199-199-89-199-199-199Zm0 94c58 0 105 47 105 105s-47 105-105 105-105-47-105-105 47-105 105-105Z"/>
-  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="94" d="M1106 349c-34-26-74-39-120-39-89 0-161 68-161 152s72 152 161 152c46 0 86-13 120-39"/>
-  <path fill="#fff" fill-rule="evenodd" d="M106 762c90 256 314 391 523 391 232 0 430-142 519-377l-13 8c-96 207-286 335-506 335-210 0-405-129-511-349Z"/>
-</svg>

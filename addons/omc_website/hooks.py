@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
+import base64
 import logging
+
+from odoo.tools import file_open
 
 _logger = logging.getLogger(__name__)
 
@@ -125,9 +128,27 @@ def apply_style_values(env):
     )
 
 
+# PNG rendered from the master SVG artwork (kept outside the module): mail clients do not
+# render SVG and Odoo converts the favicon to ICO with PIL, which cannot read SVG.
+BRAND_IMAGES = {
+    'logo': 'omc_website/static/src/img/omc_website_logo.png',
+    'favicon': 'omc_website/static/src/img/omc_favicon.png',
+}
+
+
+def set_brand_images(env):
+    """Website logo (mails, social preview) and favicon from our own artwork."""
+    vals = {}
+    for field, path in BRAND_IMAGES.items():
+        with file_open(path, 'rb') as f:
+            vals[field] = base64.b64encode(f.read())
+    env['website'].search([]).write(vals)
+
+
 def post_init_hook(env):
     """Configure palette, languages, website defaults, homepage and main menu."""
     apply_style_values(env)
+    set_brand_images(env)
     lang_model = env['res.lang']
     lang_model._activate_lang('en_US')
     en = lang_model.search([('code', '=', 'en_US')], limit=1)
