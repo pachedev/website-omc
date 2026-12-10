@@ -12,5 +12,10 @@
 			id="pdev_general_utilities.menu_background_images"
 			parent="base.menu_users"
 			action="action_web_background_image"/>
+		<!-- base_install_request deja Aplicaciones visible para todo usuario interno;
+		     solo administradores del sistema la ven. -->
+		<record id="base.menu_management" model="ir.ui.menu">
+			<field name="group_ids" eval="[Command.set([ref('base.group_system')])]"/>
+		</record>
 	</data>
 </odoo>

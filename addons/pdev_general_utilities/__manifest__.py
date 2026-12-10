@@ -2,12 +2,12 @@
 {
     "name": "Pachedev - General Utilities",
     "category": "Extra Tools",
-    "version": "19.0.1.1.0",
+    "version": "19.0.1.2.0",
     "author": "Pachedev",
     "maintainer": "Pachedev",
     "company": "Pachedev",
     "website": "https://pachedev.com",
-    "depends": ["base", "base_setup", "web", "auth_signup"],
+    "depends": ["base", "base_setup", "web", "auth_signup", "base_install_request"],
     "summary": """
 		Allows to customize odoo authentication pages and hide menus to specific users.
 	""",
