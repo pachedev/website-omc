@@ -2,7 +2,7 @@
 {
     "name": "Pachedev - General Utilities",
     "category": "Extra Tools",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.1.0",
     "author": "Pachedev",
     "maintainer": "Pachedev",
     "company": "Pachedev",
@@ -40,6 +40,7 @@
         ],
         "web.assets_backend": [
             "pdev_general_utilities/static/src/js/dialog/**/*",
+            "pdev_general_utilities/static/src/js/user_menu/user_menu.js",
             "pdev_general_utilities/static/src/css/general_styles.css",
             "pdev_general_utilities/static/src/scss/navbar.scss",
             "pdev_general_utilities/static/src/scss/custom_colors.scss",

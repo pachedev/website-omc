@@ -89,6 +89,14 @@
                     </setting>
 
                 </block>
+
+                <block title="Menú de usuario" name="pdev_general_utilities_user_menu">
+                    <setting string="Mostrar «Instalar aplicación»"
+                        help="Muestra en el menú de usuario la opción para instalar Odoo como aplicación del dispositivo"
+                        id="show_install_app">
+                        <field name="show_install_app"/>
+                    </setting>
+                </block>
             </xpath>
         </field>
     </record>

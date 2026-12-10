@@ -71,6 +71,10 @@ class ResConfigSettings(models.TransientModel):
         default=False,
         config_parameter='pdev_general_utilities.disable_passkey',
     )
+    show_install_app = fields.Boolean(
+        string="Mostrar «Instalar aplicación»",
+        config_parameter='pdev_general_utilities.show_install_app',
+    )
 
     @api.onchange('background')
     def onchange_background(self):
