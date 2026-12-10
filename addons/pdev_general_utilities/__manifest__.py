@@ -51,7 +51,7 @@
         ],
     },
     "images": [],
-    "license": "Other proprietary",
+    "license": "OPL-1",
     "installable": True,
     "auto_install": False,
     "application": False,
