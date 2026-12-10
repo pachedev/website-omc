@@ -28,7 +28,7 @@
                                             <p class="text-muted">Forever. For every user.</p>
                                             <ul class="list-unstyled text-start mt-4 mb-4">
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Access all your Odoo apps from your phone</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 12 to 19+</li>
+                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 12 to 20+</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Save up to 2 Odoo servers</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Fingerprint or face unlock</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Free server module on the Odoo App Store</li>
@@ -44,7 +44,7 @@
                                             <p class="text-muted">For companies rolling Odoo out to their team.</p>
                                             <ul class="list-unstyled text-start mt-4 mb-4">
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Everything in Free</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 17 to 19+</li>
+                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 17 to 20+</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Unlimited saved servers</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>In-app branding: your colors, logo and company name</li>
                                                 <li class="mb-2"><i class="fa fa-check text-success me-2"/>Push notifications for activities and messages</li>
@@ -57,7 +57,7 @@
                                 </div>
                                 <div class="row justify-content-center mt-4">
                                     <div class="col-12 col-lg-8 text-center">
-                                        <p class="small text-muted mb-0">Both editions use a server module from the Odoo App Store: <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client" target="_blank" rel="noopener"><strong>odoo_mobile_client</strong></a> (free) for Free, <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client_advanced" target="_blank" rel="noopener"><strong>odoo_mobile_client_advanced</strong></a> (one-time purchase) for Advanced, which installs the free base module for you. The Advanced app itself is a free download — the module license is the only cost, and it is yours for good.</p>
+                                        <p class="small text-muted mb-0">Both editions use a server module from the Odoo App Store: <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client" target="_blank" rel="noopener"><strong>odoo_mobile_client</strong></a> (free) for Free, <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client_advanced" target="_blank" rel="noopener"><strong>odoo_mobile_client_advanced</strong></a> (one-time purchase) for Advanced, which installs the free base module for you. The Advanced app itself is a free download — the module license is the only cost, and it is yours for good.</p>
                                     </div>
                                 </div>
                             </div>

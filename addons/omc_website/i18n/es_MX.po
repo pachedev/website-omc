@@ -48,13 +48,13 @@ msgstr "10. Contacto"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid "12 to 19+"
-msgstr "12 a 19+"
+msgid "12 to 20+"
+msgstr "12 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid "17 to 19+"
-msgstr "17 a 19+"
+msgid "17 to 20+"
+msgstr "17 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_privacy
@@ -287,9 +287,9 @@ msgstr ""
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
 msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You run any Odoo from 12 to 19+"
+"<i class=\"fa fa-check text-primary me-2\"/>You run any Odoo from 12 to 20+"
 msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Usas cualquier Odoo de 12 a 19+"
+"<i class=\"fa fa-check text-primary me-2\"/>Usas cualquier Odoo de 12 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -406,14 +406,14 @@ msgstr ""
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
 #: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 12 to 19+"
-msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 12 a 19+"
+msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 12 to 20+"
+msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 12 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
 #: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 17 to 19+"
-msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 17 a 19+"
+msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 17 to 20+"
+msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 17 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
@@ -473,6 +473,7 @@ msgstr ""
 msgid ""
 "<select class=\"form-select\" id=\"omcOdooVersion\" name=\"odoo_version\">\n"
 "                                                            <option value=\"\">— Select an option —</option>\n"
+"                                                            <option value=\"20\">Odoo 20</option>\n"
 "                                                            <option value=\"19\">Odoo 19</option>\n"
 "                                                            <option value=\"18\">Odoo 18</option>\n"
 "                                                            <option value=\"17\">Odoo 17</option>\n"
@@ -485,6 +486,7 @@ msgid ""
 msgstr ""
 "<select class=\"form-select\" id=\"omcOdooVersion\" name=\"odoo_version\">\n"
 "                                                            <option value=\"\">— Selecciona una opción —</option>\n"
+"                                                            <option value=\"20\">Odoo 20</option>\n"
 "                                                            <option value=\"19\">Odoo 19</option>\n"
 "                                                            <option value=\"18\">Odoo 18</option>\n"
 "                                                            <option value=\"17\">Odoo 17</option>\n"
@@ -659,13 +661,13 @@ msgstr "<span class=\"omc-step-num mb-3\">3</span>"
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
 msgid ""
-"<span><strong>Free</strong> · Odoo 12 to 19+</span>\n"
-"                                    <span><strong>Advanced</strong> · Odoo 17 to 19+</span>\n"
+"<span><strong>Free</strong> · Odoo 12 to 20+</span>\n"
+"                                    <span><strong>Advanced</strong> · Odoo 17 to 20+</span>\n"
 "                                    <span>Community &amp; Enterprise</span>\n"
 "                                    <span>Odoo.sh or self-hosted</span>"
 msgstr ""
-"<span><strong>Free</strong> · Odoo 12 a 19+</span>\n"
-"                                    <span><strong>Advanced</strong> · Odoo 17 a 19+</span>\n"
+"<span><strong>Free</strong> · Odoo 12 a 20+</span>\n"
+"                                    <span><strong>Advanced</strong> · Odoo 17 a 20+</span>\n"
 "                                    <span>Community y Enterprise</span>\n"
 "                                    <span>Odoo.sh o autoalojado</span>"
 
@@ -952,10 +954,8 @@ msgstr "Gestión de dispositivos conectados"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid "Connecting the app to a company Odoo server with a login form"
-msgstr ""
-"Conexión de la app al servidor Odoo de una empresa con un formulario de "
-"acceso"
+msgid "Add server screen to connect the app to a company Odoo server"
+msgstr "Pantalla para agregar el servidor Odoo de la empresa en la app"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
@@ -1120,10 +1120,10 @@ msgstr "Descarga Free y Advanced para Android | Odoo Mobile Client"
 #. module: omc_website
 #: model:ir.ui.view,website_meta_description:omc_website.view_download
 msgid ""
-"Download OMC Free (Odoo 12–19+) and OMC Advanced (Odoo 17–19+) on Google "
+"Download OMC Free (Odoo 12–20+) and OMC Advanced (Odoo 17–20+) on Google "
 "Play. Try both with our public demo server before connecting yours."
 msgstr ""
-"Descarga OMC Free (Odoo 12–19+) y OMC Advanced (Odoo 17–19+) en Google Play."
+"Descarga OMC Free (Odoo 12–20+) y OMC Advanced (Odoo 17–20+) en Google Play."
 " Prueba ambas con nuestro servidor demo público antes de conectar el tuyo."
 
 #. module: omc_website
@@ -1140,6 +1140,8 @@ msgstr "Página de descargas"
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 #: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+#: model_terms:ir.ui.view,arch_db:omc_website.template_header_omc
+#: model_terms:ir.ui.view,arch_db:omc_website.template_header_mobile_omc
 msgid "Download the app"
 msgstr "Descarga la app"
 
@@ -1160,8 +1162,8 @@ msgstr "Descarga la app, o explórala primero con nuestro servidor demo."
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid "Downloading the Odoo Mobile Client app on a smartphone"
-msgstr "Descarga de la app Odoo Mobile Client en un smartphone"
+msgid "Odoo Mobile Client welcome screen on a smartphone"
+msgstr "Pantalla de bienvenida de Odoo Mobile Client en un smartphone"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -1810,8 +1812,8 @@ msgstr "Odoo Mobile Client"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
-msgid "Odoo Mobile Client app running on a smartphone showing business data"
-msgstr "App Odoo Mobile Client en un smartphone mostrando datos del negocio"
+msgid "Odoo Mobile Client welcome and add server screens on smartphones"
+msgstr "Pantallas de bienvenida y de agregar servidor de Odoo Mobile Client en smartphones"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.affiliate_cta
@@ -2377,11 +2379,8 @@ msgstr "Llévate tu Odoo contigo hoy"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid ""
-"Team member using Odoo apps on a mobile phone while away from the office"
-msgstr ""
-"Miembro del equipo usando las aplicaciones de Odoo en un celular fuera de la"
-" oficina"
+msgid "Phone notification with pending Odoo activities"
+msgstr "Notificación en el celular con actividades pendientes de Odoo"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
@@ -2852,13 +2851,13 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:omc_website.view_faq
 msgid ""
 "Yes — Community and Enterprise, wherever they are hosted (Odoo.sh or your "
-"own hosting). OMC Free supports Odoo 12 to 19+, and OMC Advanced supports "
-"Odoo 17 to 19+. If you are unsure about your specific setup, write to us and"
+"own hosting). OMC Free supports Odoo 12 to 20+, and OMC Advanced supports "
+"Odoo 17 to 20+. If you are unsure about your specific setup, write to us and"
 " we will confirm."
 msgstr ""
 "Sí — Community y Enterprise, sin importar dónde estén alojados (Odoo.sh o tu"
-" propio hosting). OMC Free soporta Odoo 12 a 19+ y OMC Advanced soporta Odoo"
-" 17 a 19+. Si tienes dudas sobre tu configuración específica, escríbenos y "
+" propio hosting). OMC Free soporta Odoo 12 a 20+ y OMC Advanced soporta Odoo"
+" 17 a 20+. Si tienes dudas sobre tu configuración específica, escríbenos y "
 "te lo confirmamos."
 
 #. module: omc_website

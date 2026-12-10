@@ -39,8 +39,8 @@
                                     <div class="col-12 col-lg-6 text-center mt-5 mt-lg-0">
                                         <img class="img-fluid"
                                              style="max-height: 460px;"
-                                             src="/theme_nextbiz/static/src/img/app2-banner-mobile.png"
-                                             alt="Odoo Mobile Client app running on a smartphone showing business data"/>
+                                             src="/omc_website/static/src/img/omc_screen_hero_app.webp"
+                                             alt="Odoo Mobile Client welcome and add server screens on smartphones"/>
                                     </div>
                                 </div>
                             </div>
@@ -51,8 +51,8 @@
                             <div class="container text-center">
                                 <small class="text-uppercase fw-semibold" style="letter-spacing:.08em;">Works with the Odoo you already run</small>
                                 <div class="d-flex flex-wrap justify-content-center gap-4 mt-3">
-                                    <span><strong>Free</strong> · Odoo 12 to 19+</span>
-                                    <span><strong>Advanced</strong> · Odoo 17 to 19+</span>
+                                    <span><strong>Free</strong> · Odoo 12 to 20+</span>
+                                    <span><strong>Advanced</strong> · Odoo 17 to 20+</span>
                                     <span>Community &amp; Enterprise</span>
                                     <span>Odoo.sh or self-hosted</span>
                                 </div>

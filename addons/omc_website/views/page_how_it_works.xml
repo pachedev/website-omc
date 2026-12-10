@@ -34,8 +34,8 @@
                                     </div>
                                     <div class="col-12 col-lg-6 text-center">
                                         <img class="img-fluid" style="max-height: 380px;"
-                                             src="/theme_nextbiz/static/src/img/app2-banner-mobile.png"
-                                             alt="Downloading the Odoo Mobile Client app on a smartphone"/>
+                                             src="/omc_website/static/src/img/omc_screen_welcome.webp"
+                                             alt="Odoo Mobile Client welcome screen on a smartphone"/>
                                     </div>
                                 </div>
                             </div>
@@ -49,7 +49,7 @@
                                         <span class="omc-badge mb-3">Step 2</span>
                                         <h2 class="mb-3">Connect your Odoo server</h2>
                                         <p>Type the web address your company already uses to open Odoo — for example <em>mycompany.odoo.com</em> — and sign in with your usual username and password.</p>
-                                        <p>First time? Install the connector module on your server from the Odoo App Store: <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client" target="_blank" rel="noopener">odoo_mobile_client</a> for Free, <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client_advanced" target="_blank" rel="noopener">odoo_mobile_client_advanced</a> for Advanced. One click, no configuration.</p>
+                                        <p>First time? Install the connector module on your server from the Odoo App Store: <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client" target="_blank" rel="noopener">odoo_mobile_client</a> for Free, <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client_advanced" target="_blank" rel="noopener">odoo_mobile_client_advanced</a> for Advanced. One click, no configuration.</p>
                                         <p class="mb-3">Free saves up to two servers and lets you switch between them at any time — enough for a second company or a test environment. Advanced removes the limit.</p>
                                         <t t-call="omc_website.affiliate_cta">
                                             <t t-set="variant" t-value="'inline'"/>
@@ -58,8 +58,8 @@
                                     </div>
                                     <div class="col-12 col-lg-6 text-center">
                                         <img class="img-fluid" style="max-height: 380px;"
-                                             src="/theme_nextbiz/static/src/img/app2-activity.png"
-                                             alt="Connecting the app to a company Odoo server with a login form"/>
+                                             src="/omc_website/static/src/img/omc_screen_add_server.webp"
+                                             alt="Add server screen to connect the app to a company Odoo server"/>
                                     </div>
                                 </div>
                             </div>
@@ -77,8 +77,8 @@
                                     </div>
                                     <div class="col-12 col-lg-6 text-center">
                                         <img class="img-fluid" style="max-height: 380px;"
-                                             src="/theme_nextbiz/static/src/img/app2-right-there.png"
-                                             alt="Team member using Odoo apps on a mobile phone while away from the office"/>
+                                             src="/omc_website/static/src/img/omc_screen_notification.webp"
+                                             alt="Phone notification with pending Odoo activities"/>
                                     </div>
                                 </div>
                             </div>

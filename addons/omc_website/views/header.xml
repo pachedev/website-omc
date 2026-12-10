@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Keep brand artwork in the module, rather than relying on the website
+         binary logo. Both files occupy the same slot; CSS selects white on the
+         hero gradient and the color version on a light header. -->
+    <template id="template_header_brand_omc" inherit_id="website.option_header_brand_logo"
+              name="OMC Header Brand" priority="90">
+        <xpath expr="//a[@data-name='Navbar Logo']" position="replace">
+            <a data-name="Navbar Logo" href="/"
+               t-attf-class="navbar-brand logo omc-logo-brand #{_link_class}">
+                <img class="omc-logo omc-logo-color"
+                     src="/omc_website/static/src/img/omc_logo_monogram_color.svg"
+                     width="83" height="36" alt="Odoo Mobile Client"/>
+                <img class="omc-logo omc-logo-white"
+                     src="/omc_website/static/src/img/omc_logo_monogram_white.svg"
+                     width="83" height="36" alt="" aria-hidden="true"/>
+            </a>
+        </xpath>
+    </template>
+
+    <!-- Desktop header on top of Odoo's default one: centered menu, short
+         language codes and the download CTA on the right. Transparent/solid
+         states are handled in omc_frontend.scss + header_scroll.js. -->
+    <template id="template_header_omc" inherit_id="website.template_header_default" name="OMC Header">
+        <xpath expr="//t[@t-set='_navbar_classes']" position="attributes">
+            <attribute name="t-valuef">d-none d-lg-block</attribute>
+        </xpath>
+        <xpath expr="//t[@t-call='website.navbar_nav']" position="attributes">
+            <attribute name="_nav_class.f">mx-auto</attribute>
+        </xpath>
+        <xpath expr="//t[@t-call='website.placeholder_header_call_to_action']" position="replace">
+            <li class="d-flex align-items-center gap-3">
+                <t t-if="len(frontend_languages) &gt; 1" t-call="portal.language_selector">
+                    <t t-set="codes" t-value="True"/>
+                    <t t-set="no_text" t-value="True"/>
+                    <t t-set="_div_classes" t-value="'omc-header-lang d-flex align-items-center'"/>
+                    <t t-set="_btn_class" t-value="'btn btn-sm'"/>
+                </t>
+                <a href="/download" class="btn btn-primary omc-header-cta">Download the app</a>
+            </li>
+        </xpath>
+    </template>
+
+    <!-- Mobile menu: the language selector and the download CTA close the
+         offcanvas, where the default header puts its call to action. -->
+    <template id="template_header_mobile_omc" inherit_id="website.template_header_mobile" name="OMC Header Mobile">
+        <xpath expr="//t[@t-call='website.header_call_to_action_large']" position="replace">
+            <li t-if="len(frontend_languages) &gt; 1">
+                <t t-call="portal.language_selector">
+                    <t t-set="_div_classes" t-value="'omc-mobile-lang dropup'"/>
+                    <t t-set="_btn_class" t-value="'nav-link d-flex align-items-center w-100'"/>
+                    <t t-set="_dropdown_menu_class" t-value="'w-100'"/>
+                </t>
+            </li>
+            <li>
+                <a href="/download" class="btn btn-primary omc-header-cta w-100">Download the app</a>
+            </li>
+        </xpath>
+    </template>
+
+</odoo>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 210 1170 510" role="img" aria-labelledby="title desc">
+  <title id="title">OMC</title>
+  <desc id="desc">OMC color monogram</desc>
+  <defs>
+    <linearGradient id="omc-o" x1="112" y1="294" x2="432" y2="629" gradientUnits="userSpaceOnUse"><stop stop-color="#B73DCC"/><stop offset="1" stop-color="#6723AD"/></linearGradient>
+    <linearGradient id="omc-m" x1="420" y1="263" x2="840" y2="661" gradientUnits="userSpaceOnUse"><stop stop-color="#183A82"/><stop offset="1" stop-color="#06194E"/></linearGradient>
+    <linearGradient id="omc-c" x1="831" y1="281" x2="1133" y2="628" gradientUnits="userSpaceOnUse"><stop stop-color="#10C5E8"/><stop offset="1" stop-color="#0768C8"/></linearGradient>
+  </defs>
+  <path fill="none" stroke="url(#omc-m)" stroke-linecap="round" stroke-linejoin="round" stroke-width="100" d="M455 610V420c0-60 38-107 85-107s85 47 85 107v190M625 420c0-60 38-107 85-107s85 47 85 107v190"/>
+  <path fill="url(#omc-o)" fill-rule="evenodd" d="M273 263c-110 0-199 89-199 199s89 199 199 199 199-89 199-199-89-199-199-199Zm0 94c58 0 105 47 105 105s-47 105-105 105-105-47-105-105 47-105 105-105Z"/>
+  <path fill="none" stroke="url(#omc-c)" stroke-linecap="round" stroke-width="94" d="M1106 349c-34-26-74-39-120-39-89 0-161 68-161 152s72 152 161 152c46 0 86-13 120-39"/>
+</svg>

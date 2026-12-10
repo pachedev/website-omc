@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 """This site has no blog.
 
-`website_blog` is only installed because theme_nextbiz depends on it, so its
-public routes are shadowed here: they answer 404 and stay out of the sitemap.
-Our module loads after website_blog, so these definitions win.
+Its public routes answer 404 and stay out of the sitemap, also on databases
+where website_blog is still installed (it used to come in with the theme).
 """
 import werkzeug.exceptions
 

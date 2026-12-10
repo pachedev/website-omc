@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+import logging
+
+_logger = logging.getLogger(__name__)
 
 # Download stays out of the main menu: the header CTA already covers it. FAQ is
 # abbreviated in both languages so the menu still fits on one line.
@@ -13,91 +16,92 @@ MENU_ITEMS = [
 ]
 
 
-HEADER_CTA_ARCH = """<data>
-    <xpath expr="//div[@data-name='Button']//a" position="replace">
-        <div class="d-flex align-items-center justify-content-end gap-3">
-            <t t-if="len(frontend_languages) &gt; 1" t-call="portal.language_selector">
-                <t t-set="codes" t-value="True"/>
-                <t t-set="no_text" t-value="True"/>
-                <t t-set="_div_classes" t-value="'omc-header-lang d-flex align-items-center'"/>
-                <t t-set="_btn_class" t-value="'btn btn-sm'"/>
-            </t>
-            <a href="/download" class="btn btn-primary omc-header-cta">Download the app</a>
-        </div>
-    </xpath>
-    <xpath expr="//div[hasclass('header-center')][1]" position="attributes">
-        <attribute name="class">col-md-6 d-none d-md-block header-center</attribute>
-    </xpath>
-    <xpath expr="//div[hasclass('header-center')][2]" position="attributes">
-        <attribute name="class">col-md-3 d-none d-md-block header-center</attribute>
-    </xpath>
-    <xpath expr="//t[@t-call='theme_nextbiz.bizople_mobile_bottom_icon_bar']" position="replace"/>
-</data>"""
+# Odoo's own header elements this design does not use.
+HEADER_OPTIONS_OFF = (
+    'website.header_search_box',
+    'website.header_text_element',
+    'website.header_call_to_action',
+    'website.header_social_links',
+)
+LAYOUT_OPTIONS_ON = (
+    'website.option_footer_scrolltop',
+)
 
 
-def _setup_sidebar_logo(env):
-    """Fill theme_nextbiz's `sidebar_logo`, used by the mobile sidebar header.
-
-    It is a separate Binary field on `website` that ships empty, so the mobile
-    menu renders a broken image until it is set. The site logo works as-is
-    there: the sidebar has a white background.
-    """
+def setup_header_options(env):
+    """Switch Odoo's header/footer options to what the design uses, per site."""
     for website in env['website'].search([]):
-        if 'sidebar_logo' in website._fields and not website.sidebar_logo:
-            website.sidebar_logo = website.logo
+        Site = website.with_context(website_id=website.id)
+        for key, active in [(k, False) for k in HEADER_OPTIONS_OFF] + [(k, True) for k in LAYOUT_OPTIONS_ON]:
+            view = Site.viewref(key, raise_if_not_found=False)
+            if view and view.active != active:
+                view.with_context(website_id=website.id).write({'active': active})
 
 
-def _setup_theme_header(env):
-    """Enable nextbiz header 8 and swap its "Get Quote" CTA for ours.
+def remove_duplicate_menus(env):
+    """Keep one site menu per name and URL.
 
-    Theme views are theme.ir.ui.view templates; their real per-website
-    ir.ui.view copies carry the theme key but no xmlid, so they can only be
-    reached through the ORM.
-    """
+    Updating `website` re-creates its default Home and Contact us menus and
+    copies them into every site menu, next to the ones this module created."""
+    Menu = env['website.menu'].with_context(lang='en_US')
+    for website in env['website'].search([]):
+        seen = set()
+        for menu in Menu.browse(website.menu_id.child_id.ids).sorted('id'):
+            key = (menu.name, menu.url)
+            if key in seen:
+                _logger.info('omc_website: duplicate menu %s (%s %s) removed.', menu.id, menu.name, menu.url)
+                menu.unlink()
+            else:
+                seen.add(key)
+
+
+def use_default_header(env):
+    """Turn off theme_nextbiz header/footer templates and turn on Odoo's default
+    header for every site (the module's own header inherits from it)."""
     View = env['ir.ui.view'].with_context(active_test=False)
-    headers = View.search([('key', '=', 'theme_nextbiz.theme_nextbiz_header8')])
-    headers.write({'active': True})
-    for header in headers:
-        if View.search_count([('key', '=', 'omc_website.header_cta'),
-                              ('inherit_id', '=', header.id)]):
-            continue
-        cta = env['ir.ui.view'].create({
-            'name': 'OMC Header CTA',
-            'type': 'qweb',
-            'mode': 'extension',
-            'inherit_id': header.id,
-            'key': 'omc_website.header_cta',
-            'website_id': header.website_id.id,
-            'arch': HEADER_CTA_ARCH,
-        })
-        cta.update_field_translations('arch_db', {
-            'es_MX': {'Download the app': 'Descarga la app'},
-        })
+    theme_layouts = View.search([
+        ('key', '=like', 'theme_nextbiz.%'),
+        ('active', '=', True),
+        '|', ('key', 'ilike', 'header'), ('key', 'ilike', 'footer'),
+    ])
+    theme_layouts.write({'active': False})
+    for website in env['website'].search([]):
+        view = website.with_context(website_id=website.id).viewref(
+            'website.template_header_default', raise_if_not_found=False)
+        if view and not view.active:
+            view.with_context(website_id=website.id).write({'active': True})
 
 
-def _apply_brand_palette(env):
-    """Activate the 'omc-1' palette through the editor's own mechanism.
+def apply_style_values(env):
+    """Palette, fonts and layout through the editor's own mechanism.
 
-    Same approach as the Website customize panel: the choice is persisted as an
-    SCSS customization, so it survives theme updates instead of relying on a
-    map-merge that has to outrank the theme.
+    Same approach as the Website customize panel: the values are persisted as
+    an SCSS customization (user_values.scss).
     """
     env['website.assets'].make_scss_customization(
         '/website/static/src/scss/options/user_values.scss',
-        {'color-palettes-name': "'omc-1'"},
+        {
+            'color-palettes-name': "'omc-1'",
+            'font': "'Lato'",
+            'headings-font': "'Raleway'",
+            'navbar-font': "'Lato'",
+            'buttons-font': "'Lato'",
+            'header-template': "'default'",
+            'footer-template': "'default'",
+            'footer-scrolltop': 'true',
+        },
     )
 
 
 def post_init_hook(env):
     """Configure palette, languages, website defaults, homepage and main menu."""
-    _apply_brand_palette(env)
+    apply_style_values(env)
     lang_model = env['res.lang']
     lang_model._activate_lang('en_US')
     en = lang_model.search([('code', '=', 'en_US')], limit=1)
     es = lang_model.search([('code', '=', 'es_MX')], limit=1)
 
-    _setup_theme_header(env)
-    _setup_sidebar_logo(env)
+    setup_header_options(env)
 
     # Our pages own these URLs; drop the default/theme pages that shipped on
     # them (duplicate URLs would also break canonical/hreflang resolution).
@@ -110,13 +114,8 @@ def post_init_hook(env):
             ('url', '=', url), ('id', '!=', page.id),
         ]).unlink()
 
-    # This site has no blog: website_blog only comes in as a theme dependency,
-    # so its menu entries go away and the seed blog is archived (which also
-    # keeps /blog out of the sitemap).
+    # This site has no blog.
     env['website.menu'].search([('url', 'like', '/blog')]).unlink()
-    blogs = env['blog.blog'].with_context(active_test=False).search([])
-    if blogs:
-        blogs.write({'active': False})
 
     # Theme demo pages we do not use: unpublish so they stop being reachable
     # and drop out of the sitemap.

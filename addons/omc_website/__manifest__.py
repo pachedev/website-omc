@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Odoo Mobile Client — Website',
-    'version': '19.0.2.0.0',
+    'version': '19.0.2.1.0',
     'category': 'Website',
     'summary': 'Marketing website and contact leads for Odoo Mobile Client (OMC)',
     'description': """
@@ -10,7 +10,7 @@ home, how it works, free vs advanced, use cases, pricing,
 download, FAQ, contact, privacy policy and terms & conditions.
 
 Brand identity: 'omc-1' palette with color combinations, design tokens
-and own snippet styles on top of theme_nextbiz.
+and own header, footer and snippet styles on top of Odoo's default layout.
 
 Contact: own form (/contactus) with honeypot, Cloudflare Turnstile,
 privacy consent and an internal lead pipeline with manual conversion
@@ -23,7 +23,6 @@ English source copy, Spanish (es_MX) translations via i18n.
     'license': 'Other proprietary',
     'depends': [
         'website',
-        'theme_nextbiz',
         'mail',
         'website_cf_turnstile',
     ],
@@ -38,6 +37,7 @@ English source copy, Spanish (es_MX) translations via i18n.
         # Layout
         'views/layout.xml',
         'views/affiliate_cta.xml',
+        'views/header.xml',
         'views/header_footer.xml',
         # Pages
         'views/page_home.xml',

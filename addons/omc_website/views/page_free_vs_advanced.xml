@@ -95,8 +95,8 @@
                                             </tr>
                                             <tr>
                                                 <td>Supported Odoo versions</td>
-                                                <td class="text-center">12 to 19+</td>
-                                                <td class="text-center">17 to 19+</td>
+                                                <td class="text-center">12 to 20+</td>
+                                                <td class="text-center">17 to 20+</td>
                                             </tr>
                                             <tr>
                                                 <td>Server module (Odoo App Store)</td>
@@ -106,7 +106,7 @@
                                         </tbody>
                                     </table>
                                 </div>
-                                <p class="small text-muted mb-0">Free and Advanced are two separate apps — install the one that matches the module on your server: <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client" target="_blank" rel="noopener">odoo_mobile_client</a> for Free, <a href="https://apps.odoo.com/apps/modules/19.0/odoo_mobile_client_advanced" target="_blank" rel="noopener">odoo_mobile_client_advanced</a> for Advanced, which installs the base module for you.</p>
+                                <p class="small text-muted mb-0">Free and Advanced are two separate apps — install the one that matches the module on your server: <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client" target="_blank" rel="noopener">odoo_mobile_client</a> for Free, <a href="https://apps.odoo.com/apps/modules/20.0/odoo_mobile_client_advanced" target="_blank" rel="noopener">odoo_mobile_client_advanced</a> for Advanced, which installs the base module for you.</p>
                             </div>
                         </section>
 
@@ -172,7 +172,7 @@
                                             <ul class="list-unstyled mb-0">
                                                 <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You mainly need to consult and update Odoo on the move</li>
                                                 <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Two saved servers are enough for you</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You run any Odoo from 12 to 19+</li>
+                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You run any Odoo from 12 to 20+</li>
                                                 <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You want to start today at no cost</li>
                                             </ul>
                                         </div>

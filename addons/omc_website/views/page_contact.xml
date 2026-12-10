@@ -72,6 +72,7 @@
                                                         <label class="form-label" for="omcOdooVersion">Your Odoo version</label>
                                                         <select class="form-select" id="omcOdooVersion" name="odoo_version">
                                                             <option value="">— Select an option —</option>
+                                                            <option value="20">Odoo 20</option>
                                                             <option value="19">Odoo 19</option>
                                                             <option value="18">Odoo 18</option>
                                                             <option value="17">Odoo 17</option>

@@ -37,7 +37,7 @@
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
                                         <img class="img-fluid" style="max-height: 320px;"
-                                             src="/theme_nextbiz/static/src/img/app2-boost1.png"
+                                             src="/omc_website/static/src/img/omc_screen_sales.webp"
                                              alt="Salesperson updating Odoo CRM opportunities from a mobile phone"/>
                                     </div>
                                 </div>
@@ -60,7 +60,7 @@
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
                                         <img class="img-fluid" style="max-height: 320px;"
-                                             src="/theme_nextbiz/static/src/img/app2-boost2.png"
+                                             src="/omc_website/static/src/img/omc_screen_inventory.webp"
                                              alt="Warehouse worker checking Odoo inventory levels on a mobile device"/>
                                     </div>
                                 </div>
@@ -83,7 +83,7 @@
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
                                         <img class="img-fluid" style="max-height: 320px;"
-                                             src="/theme_nextbiz/static/src/img/app2-activity.png"
+                                             src="/omc_website/static/src/img/omc_screen_dashboard.webp"
                                              alt="Business owner reviewing Odoo dashboards and reports on a smartphone"/>
                                     </div>
                                 </div>
@@ -106,7 +106,7 @@
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
                                         <img class="img-fluid" style="max-height: 320px;"
-                                             src="/theme_nextbiz/static/src/img/app2-right-there.png"
+                                             src="/omc_website/static/src/img/omc_screen_projects.webp"
                                              alt="Consultant logging timesheets and project tasks in Odoo from a phone"/>
                                     </div>
                                 </div>

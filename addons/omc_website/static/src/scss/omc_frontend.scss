@@ -232,9 +232,8 @@
 }
 
 // ── Footer ─────────────────────────────────────────────────────────────────
-// Background and text colors come from the o_cc5 combo. Links need
-// !important because theme_nextbiz styles footer anchors through
-// #footer_theme_* id selectors, which outrank any class selector.
+// Background and text colors come from the o_cc5 combo; links are forced
+// white so the o_cc5 link color does not tint them.
 .omc-footer {
 
     a {
@@ -255,6 +254,12 @@
         font-size: .75rem;
         letter-spacing: .08em;
         margin-bottom: 1rem;
+    }
+
+    .omc-footer-logo {
+        display: block;
+        width: auto;
+        height: 104px;
     }
 
     .omc-footer-brand {
@@ -310,9 +315,28 @@
 #wrapwrap > header {
     transition: background-color .25s ease, box-shadow .25s ease;
 
-    .nextbiz-header8 .middle-header {
-        padding-top: .5rem;
-        padding-bottom: .5rem;
+    > .navbar {
+        padding-top: .75rem;
+        padding-bottom: .75rem;
+    }
+}
+
+// Both native SVG variants reserve exactly the same space. This avoids the
+// luminance filter used before and keeps the change of header state smooth.
+.omc-logo-brand {
+    display: grid;
+    padding-top: 0;
+    padding-bottom: 0;
+
+    .omc-logo {
+        grid-area: 1 / 1;
+        display: block;
+        transition: opacity .2s ease, visibility .2s ease, height .2s ease;
+    }
+
+    .omc-logo-white {
+        opacity: 0;
+        visibility: hidden;
     }
 }
 
@@ -329,9 +353,7 @@
 
         // The theme's navbar carries the menu color combination, so it has to
         // be cleared too or it paints over the transparent header.
-        > .navbar,
-        .nextbiz-header8,
-        .middle-header {
+        > .navbar {
             background-color: transparent !important;
             background-image: none !important;
         }
@@ -354,16 +376,21 @@
             color: var(--omc-primary) !important;
         }
 
-        #show-sidebar {
-            color: #fff;
-            border-color: rgba(255, 255, 255, .5);
+        // Mobile menu toggler: white bars over the gradient.
+        .navbar-toggler-icon {
+            filter: brightness(0) invert(1);
         }
 
-        // The brand logo is dark-on-light artwork; over the gradient it needs
-        // to read as white. Reverted in the scrolled (white) state below.
-        .navbar-brand img,
-        img.logo {
-            filter: brightness(0) invert(1);
+        // Use the white SVG directly over the gradient: filters alter the
+        // antialiasing and do not work for a multi-color brand mark.
+        .omc-logo-color {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .omc-logo-white {
+            opacity: 1;
+            visibility: visible;
         }
     }
 
@@ -397,9 +424,7 @@
     box-shadow: 0 2px 16px rgba(8, 28, 78, .1);
 
     // Same reason as above: clear the navbar so the white header shows through.
-    > .navbar,
-    .nextbiz-header8,
-    .middle-header {
+    > .navbar {
         background-color: transparent !important;
         background-image: none !important;
     }
@@ -427,16 +452,40 @@
         }
     }
 
-    #show-sidebar {
-        color: var(--omc-navy);
-        border-color: rgba(8, 28, 78, .2);
-    }
-
-    // Back to the original artwork on the white header.
-    .navbar-brand img,
-    img.logo {
+    .navbar-toggler-icon {
         filter: none;
     }
+
+    // The color SVG is the default on a light header.
+    .omc-logo-color {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .omc-logo-white {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+// Logo size. Odoo sizes header logos with `header .navbar-brand.logo img`
+// (2.5rem), so this needs a more specific selector. The header uses the
+// monogram (no text, viewBox cropped, ratio ~2.29); the full logo with its
+// name lives in the footer.
+#wrapwrap > header .navbar-brand.omc-logo-brand img.omc-logo {
+    width: auto;
+    height: 36px;
+    max-height: none;
+
+    @media (max-width: 991.98px) {
+        height: 32px;
+    }
+}
+
+// Scrolled header: a bit more compact.
+#wrapwrap > header.omc-scrolled .navbar-brand.omc-logo-brand img.omc-logo,
+#wrapwrap > header.o_header_is_scrolled .navbar-brand.omc-logo-brand img.omc-logo {
+    height: 32px;
 }
 
 // --- Pages without a hero: solid header, no overlay ---
@@ -448,9 +497,7 @@
     background-color: #fff !important;
     border-bottom: 1px solid var(--omc-border);
 
-    > .navbar,
-    .nextbiz-header8,
-    .middle-header {
+    > .navbar {
         background-color: transparent !important;
         background-image: none !important;
     }
@@ -475,10 +522,31 @@
 
 // Keep the menu on one line on desktop so no item gets clipped.
 @media (min-width: 992px) {
-    .nextbiz-header8 .navbar-collapse .nav-link {
+    #wrapwrap > header .navbar #top_menu .nav-link {
         white-space: nowrap;
         padding-left: .75rem !important;
         padding-right: .75rem !important;
+    }
+}
+
+// Mobile menu (offcanvas): white panel, so navy links and the solid CTA,
+// whatever state the header itself is in.
+#wrapwrap > header .offcanvas.o_navbar_mobile {
+
+    .nav-link,
+    .dropdown-toggle {
+        color: var(--omc-navy) !important;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+        color: var(--omc-primary) !important;
+    }
+
+    .omc-header-cta {
+        background-color: var(--omc-primary) !important;
+        border-color: var(--omc-primary) !important;
+        color: #fff !important;
     }
 }
 
@@ -575,5 +643,27 @@
 
     .invalid-feedback.d-block {
         font-size: .8125rem;
+    }
+}
+
+// ── App screenshots (phone mockups) ────────────────────────────────────────
+// The WebP files carry no shadow: it is drawn here so it follows the phone
+// outline (drop-shadow, not a box) and suits each background. Matched by
+// path so it also covers page copies edited in the website editor.
+img[src*="/omc_website/static/src/img/omc_screen_"] {
+    filter: drop-shadow(0 14px 22px rgba(8, 28, 78, .12)) drop-shadow(0 3px 6px rgba(8, 28, 78, .08));
+}
+
+// On the hero gradient a soft, deeper navy reads as depth instead of grey.
+.omc-hero img[src*="/omc_website/static/src/img/omc_screen_"] {
+    filter: drop-shadow(0 24px 36px rgba(6, 14, 60, .32)) drop-shadow(0 6px 10px rgba(6, 14, 60, .18));
+}
+
+// On phones the single-phone mockups would take most of the screen: keep
+// them compact (the inline max-height is meant for desktop columns).
+@media (max-width: 767.98px) {
+    #wrap img[src*="/omc_website/static/src/img/omc_screen_"]:not([src*="omc_screen_hero"]) {
+        max-height: 260px !important;
+        width: auto;
     }
 }

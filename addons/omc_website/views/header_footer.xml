@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
-    <!-- Header (theme_nextbiz header 8) is activated in hooks.py: theme views
-         live as theme.ir.ui.view templates and their real per-website
-         ir.ui.view copies have a key but no xmlid, so no <record>/<template>
-         can target them from a regular module. The CTA replacement view is
-         created there too. -->
-
     <!-- Only the admin signs in to this Odoo: hide the public "Sign in" link
          that the header pulls in through portal.placeholder_user_sign_in. -->
     <record id="portal.user_sign_in" model="ir.ui.view">
@@ -29,7 +23,10 @@
                     <div class="container">
                         <div class="row g-4">
                             <div class="col-12 col-lg-4 pe-lg-5">
-                                <div class="h5 omc-footer-brand mb-2">Odoo Mobile Client</div>
+                                <a href="/" class="d-inline-block mb-3">
+                                    <img class="omc-footer-logo" src="/omc_website/static/src/img/omc_logo_white.svg"
+                                         width="124" height="104" alt="Odoo Mobile Client"/>
+                                </a>
                                 <p class="omc-footer-tagline mb-3">The mobile app that puts your own
                                     Odoo server in your team's pocket.</p>
                                 <t t-if="len(frontend_languages) &gt; 1" t-call="portal.language_selector">
