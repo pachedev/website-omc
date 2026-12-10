@@ -45,18 +45,18 @@
                                         <tbody>
                                             <tr>
                                                 <td>Native app for all your Odoo apps</td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Sign in with your Odoo account</td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Fingerprint or face unlock</td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr class="fw-semibold">
                                                 <td>Saved servers</td>
@@ -65,33 +65,33 @@
                                             </tr>
                                             <tr>
                                                 <td>Push notifications for activities and messages</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>In-app branding: your colors, logo and company name</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>QR onboarding for your team</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Barcode scanner</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Document scanner</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Connected device management</td>
-                                                <td class="text-center"><span class="fa fa-minus text-muted" title="Not included"/></td>
-                                                <td class="text-center"><span class="fa fa-check text-success" title="Included"/></td>
+                                                <td class="text-center"><span class="oi text-muted" data-icon="remove" title="Not included"/></td>
+                                                <td class="text-center"><span class="oi text-success" data-icon="check" title="Included"/></td>
                                             </tr>
                                             <tr>
                                                 <td>Supported Odoo versions</td>
@@ -125,28 +125,28 @@
                                 <div class="row g-4">
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-paint-brush"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="brush"/></span>
                                             <h5>Your look inside the app</h5>
                                             <p class="mb-0">Your colors across the app, and your logo and company name in the side menu, plus your own welcome screen — all managed from Odoo. The store icon and app name stay as published.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-bell"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi oi-filled" data-icon="notifications"/></span>
                                             <h5>Push notifications</h5>
                                             <p class="mb-0">Activities and messages reach your people on their phone, so nothing waits until someone opens a laptop.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-camera"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="photo_camera"/></span>
                                             <h5>Scanners built in</h5>
                                             <p class="mb-0">Barcode and document scanning straight from the camera — useful anywhere stock or paperwork moves.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-shield"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="security"/></span>
                                             <h5>Easy rollout</h5>
                                             <p class="mb-0">Each person signs in by scanning a QR code, and you keep an eye on the connected devices from Odoo.</p>
                                         </div>
@@ -167,25 +167,25 @@
                                 <div class="row g-4">
                                     <div class="col-12 col-lg-6">
                                         <div class="omc-card h-100 p-4 p-lg-5">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-mobile"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="smartphone"/></span>
                                             <h4>Choose Free if…</h4>
                                             <ul class="list-unstyled mb-0">
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You mainly need to consult and update Odoo on the move</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Two saved servers are enough for you</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You run any Odoo from 12 to 20+</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You want to start today at no cost</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You mainly need to consult and update Odoo on the move</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Two saved servers are enough for you</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You run any Odoo from 12 to 20+</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You want to start today at no cost</li>
                                             </ul>
                                         </div>
                                     </div>
                                     <div class="col-12 col-lg-6">
                                         <div class="omc-card omc-card-accent h-100 p-4 p-lg-5">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-building"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="business"/></span>
                                             <h4>Choose Advanced if…</h4>
                                             <ul class="list-unstyled mb-0">
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You are rolling out Odoo to a whole team</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You need more than two servers, or your own branding</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>You want your people notified on their phone</li>
-                                                <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Scanning barcodes or documents is part of the job</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You are rolling out Odoo to a whole team</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You need more than two servers, or your own branding</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>You want your people notified on their phone</li>
+                                                <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Scanning barcodes or documents is part of the job</li>
                                             </ul>
                                         </div>
                                     </div>

@@ -3,7 +3,16 @@
 
     <template id="gtm_layout" name="Website Google Tag Manager Script" inherit_id="website.layout">
         <xpath expr="//head" position="inside">
-            <t t-if="website and website.gtm_get_key() and not editable" name="gtm_script">
+            <!-- The container identifier is inert by itself. The frontend uses
+                 it only after Odoo's optional-cookie consent event. -->
+            <t t-if="website and website.gtm_get_key() and not editable" name="gtm_configuration">
+                <script>
+                    window.__pdevGtmContainerId = <t t-out="json.dumps(website.gtm_get_key())"/>;
+                </script>
+            </t>
+            <!-- Do not contact Google nor create analytics cookies until the
+                 visitor has accepted Odoo's optional-cookie category. -->
+            <t t-if="website and website.gtm_get_key() and not editable and env['ir.http']._is_allowed_cookie('optional')" name="gtm_script">
                 <t name="gtm_prior_calls"/>
                 <!-- Google Tag Manager -->
                 <script>

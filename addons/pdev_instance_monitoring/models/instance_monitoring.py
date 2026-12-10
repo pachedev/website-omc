@@ -349,7 +349,7 @@ class InstanceMonitoring(models.Model):
         self.ensure_one()
         if self.internal_base_url:
             return self.internal_base_url.rstrip("/")
-        public = self.env["ir.config_parameter"].sudo().get_param("web.base.url") or ""
+        public = self.env["ir.config_parameter"].sudo().get_str("web.base.url")
         return public.rstrip("/")
 
     def endpoint_urls(self):

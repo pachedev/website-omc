@@ -23,15 +23,15 @@
                                         </div>
                                         <div class="d-flex flex-wrap gap-4">
                                             <div class="d-flex align-items-center gap-2">
-                                                <i class="fa fa-plug"/>
+                                                <i class="oi" data-icon="power"/>
                                                 <small>Works with your existing Odoo</small>
                                             </div>
                                             <div class="d-flex align-items-center gap-2">
-                                                <i class="fa fa-mobile"/>
+                                                <i class="oi" data-icon="smartphone"/>
                                                 <small>Android and iOS</small>
                                             </div>
                                             <div class="d-flex align-items-center gap-2">
-                                                <i class="fa fa-lock"/>
+                                                <i class="oi" data-icon="lock"/>
                                                 <small>Your data stays on your server</small>
                                             </div>
                                         </div>
@@ -73,22 +73,22 @@
                                 </div>
                                 <div class="row g-4">
                                     <div class="col-12 col-md-6 col-lg-3 omc-feature">
-                                        <span class="omc-icon-box"><i class="fa fa-sign-in"/></span>
+                                        <span class="omc-icon-box"><i class="oi" data-icon="login"/></span>
                                         <h5>Simple, native sign-in</h5>
                                         <p class="mb-0">Log in with the same Odoo username and password your team already uses. No new accounts to manage.</p>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3 omc-feature">
-                                        <span class="omc-icon-box"><i class="fa fa-server"/></span>
+                                        <span class="omc-icon-box"><i class="oi" data-icon="dns"/></span>
                                         <h5>Two servers, one app</h5>
                                         <p class="mb-0">Save up to two Odoo servers and switch between them in seconds — handy for a second company or a test environment. Advanced lifts the limit.</p>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3 omc-feature">
-                                        <span class="omc-icon-box"><i class="fa fa-bolt"/></span>
+                                        <span class="omc-icon-box"><i class="oi" data-icon="flash_on"/></span>
                                         <h5>Reliable session</h5>
                                         <p class="mb-0">Stay signed in and keep working smoothly, even when your connection on the road is not perfect.</p>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3 omc-feature">
-                                        <span class="omc-icon-box"><i class="fa fa-shield"/></span>
+                                        <span class="omc-icon-box"><i class="oi" data-icon="security"/></span>
                                         <h5>Secure by design</h5>
                                         <p class="mb-0">Your credentials are stored only in your phone's secure storage, with optional fingerprint or face unlock.</p>
                                     </div>
@@ -146,28 +146,28 @@
                                 <div class="row g-4">
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card omc-card-hover h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-briefcase"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="work"/></span>
                                             <h5>Sales on the road</h5>
                                             <p class="mb-0">Check customers, update opportunities and send quotes between meetings.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card omc-card-hover h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-cubes"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="inventory_2"/></span>
                                             <h5>Warehouse and inventory</h5>
                                             <p class="mb-0">Look up stock, receive goods and validate transfers right from the floor.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card omc-card-hover h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-line-chart"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="show_chart"/></span>
                                             <h5>Managers and owners</h5>
                                             <p class="mb-0">Review dashboards and approve requests without opening your laptop.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-6 col-lg-3">
                                         <div class="omc-card omc-card-hover h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-calendar"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi oi-filled" data-icon="calendar_today"/></span>
                                             <h5>Services and consulting</h5>
                                             <p class="mb-0">Manage your agenda, projects and timesheets while you are with clients.</p>
                                         </div>
@@ -205,10 +205,10 @@
                                     <p class="mb-4">Free to download. Connects to the Odoo server you already have.</p>
                                     <div class="d-flex flex-wrap justify-content-center gap-2">
                                         <a href="/download" class="btn btn-primary omc-pill">
-                                            <span class="fa fa-android me-2"/>Google Play
+                                            <span class="oi me-2" data-icon="oi_android"/>Google Play
                                         </a>
                                         <a href="/download" class="btn btn-outline-primary omc-pill">
-                                            <span class="fa fa-apple me-2"/>App Store
+                                            <span class="oi me-2" data-icon="oi_apple"/>App Store
                                         </a>
                                     </div>
                                 </div>

@@ -16,7 +16,7 @@
                        decoration-danger="last_result == 'failure'"/>
                 <field name="last_error" optional="hide"/>
                 <button name="action_send_test" type="object"
-                        string="Send test" icon="fa-paper-plane"
+                        string="Send test" icon="send" icon_class="oi-filled"
                         invisible="mode != 'push'"/>
             </list>
         </field>

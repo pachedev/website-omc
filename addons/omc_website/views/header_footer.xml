@@ -16,6 +16,10 @@
     <!-- Brand footer. Colors come from the o_cc5 combo (navy background with
          readable text), so no color overrides are needed here. -->
     <template id="omc_footer" inherit_id="website.layout" name="OMC Footer" active="True">
+        <!-- The branded footer provides its own language selector and legal bar. -->
+        <xpath expr="//footer[@id='bottom']" position="before">
+            <t t-set="no_copyright" t-value="True"/>
+        </xpath>
         <xpath expr="//div[@id='footer']" position="replace">
             <div id="footer" class="oe_structure oe_structure_solo o_cc o_cc5 omc-footer" t-ignore="true"
                 t-if="not no_footer">
@@ -72,7 +76,7 @@
                                     <li>
                                         <a href="https://buymeacoffee.com/pachedev" target="_blank"
                                            rel="noopener">
-                                            <span class="fa fa-coffee me-2" />Support the project </a>
+                                            <span class="oi me-2" data-icon="coffee" />Support the project </a>
                                     </li>
                                 </ul>
                             </div>
@@ -81,11 +85,11 @@
                                 <ul class="omc-footer-links">
                                     <li>
                                         <a href="/download">
-                                            <span class="fa fa-android me-2" />Google Play </a>
+                                            <span class="oi me-2" data-icon="oi_android" />Google Play </a>
                                     </li>
                                     <li>
                                         <a href="/download">
-                                            <span class="fa fa-apple me-2" />App Store </a>
+                                            <span class="oi me-2" data-icon="oi_apple" />App Store </a>
                                     </li>
                                 </ul>
                             </div>
@@ -97,6 +101,12 @@
                                     </li>
                                     <li>
                                         <a href="/terms">Terms &amp; Conditions</a>
+                                    </li>
+                                    <li>
+                                        <a href="/website/cookie-policy">Cookie preferences</a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="o_cookies_bar_toggle">Update cookie preferences</a>
                                     </li>
                                 </ul>
                             </div>

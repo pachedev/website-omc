@@ -22,7 +22,7 @@
             <!-- Card: sits next to other cards, e.g. the download requirements -->
             <t t-if="variant == 'card'">
                 <div class="omc-card omc-affiliate-card h-100 p-4">
-                    <span class="omc-icon-box mb-3"><i class="fa fa-rocket"/></span>
+                    <span class="omc-icon-box mb-3"><i class="oi" data-icon="rocket_launch"/></span>
                     <h5>Don't have Odoo yet?</h5>
                     <p class="mb-3">Create your Odoo account, pick the apps your business needs
                         and then connect the app to your own server.</p>

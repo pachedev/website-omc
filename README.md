@@ -1,17 +1,18 @@
-# Odoo Mobile Client
+# Odoo Mobile Client — Odoo 20
 
-Instancia Odoo 19 gestionada con [saas-platform-cli](https://github.com/pachedev/saas-platform-cli).
+Instancia Odoo 20 independiente, gestionada con [saas-platform-cli](https://github.com/pachedev/saas-platform-cli).
+Convive temporalmente con la versión 19; el corte público se hace cambiando el proxy.
 
 | | |
 |---|---|
-| **Proyecto** | `odoo-mobile-client` |
+| **Proyecto** | `odoo-mobile-client-v20` |
 | **Entorno** | `prod` |
-| **Odoo** | v19 |
-| **Contenedor** | `odoo-mobile-client-odoo19` |
-| **Base de datos** | `omc_v19_prod` |
+| **Odoo** | v20 |
+| **Contenedor** | `odoo-mobile-client-v20-odoo20` |
+| **Base de datos** | `omc_v20_prod` |
 | **PostgreSQL** | runtime compartido (`postgres-runtime:1920`) |
-| **Puerto HTTP** | `8101` |
-| **Puerto chat** | `8201` (`gevent_port`) |
+| **Puerto HTTP** | `8102` |
+| **Puerto chat** | `8202` (`gevent_port`) |
 | **Red Docker** | `proxy` |
 | **Idioma** | `es_MX` |
 | **Datos demo** | no |
@@ -21,7 +22,7 @@ Instancia Odoo 19 gestionada con [saas-platform-cli](https://github.com/pachedev
 ## Estructura
 
 ```
-odoo-mobile-client/
+odoo-mobile-client-v20/
 ├── docker-compose.yml    ← servicios de la instancia (rutas del host desde el .env)
 ├── .env                  ← secretos y rutas de ESTA máquina — NO se versiona
 ├── .env.example          ← plantilla documentada de las variables
@@ -43,8 +44,8 @@ cada host. Después de clonar:
 ```bash
 export PLATFORM_ROOT=/opt/platform        # el que aplique en este host
 
-render-odoo-env --project odoo-mobile-client --env prod
-odoo-service --project odoo-mobile-client --env prod --action start
+render-odoo-env --project odoo-mobile-client-v20 --env prod
+odoo-service --project odoo-mobile-client-v20 --env prod --action start
 ```
 
 `render-odoo-env` reconstruye el `.env` resolviendo las rutas contra el `PLATFORM_ROOT`
@@ -66,14 +67,14 @@ definida en el `.env`:
 | `/var/lib/odoo/filestore` | `HOST_FILESTORE_PATH` |
 | `/var/lib/odoo/sessions` | `HOST_SESSIONS_PATH` |
 
-Por defecto apuntan a `$PLATFORM_ROOT/shared/{filestore,sessions}/prod/odoo-mobile-client`.
+Por defecto apuntan a `$PLATFORM_ROOT/shared/{filestore,sessions}/prod/odoo-mobile-client-v20`.
 Pueden apuntar a otro disco sin tocar el `docker-compose.yml`.
 
 > Cambiar un `HOST_*_PATH` **no mueve datos**. Odoo arrancaría contra un directorio vacío
 > y los adjuntos dejarían de resolverse. Para mover el filestore: detén la instancia,
 > copia el directorio, actualiza el `.env`, levanta.
 
-La base de datos `omc_v19_prod` vive en `postgres-runtime`, fuera de este proyecto.
+La base de datos `omc_v20_prod` vive en `postgres-runtime`, fuera de este proyecto.
 
 ---
 
@@ -81,19 +82,19 @@ La base de datos `omc_v19_prod` vive en `postgres-runtime`, fuera de este proyec
 
 ```bash
 # Servicio
-odoo-service --project odoo-mobile-client --env prod --action start|stop|restart|status
+odoo-service --project odoo-mobile-client-v20 --env prod --action start|stop|restart|status
 
 # Logs
-odoo-service --project odoo-mobile-client --env prod --action logs          # log de Odoo
-odoo-service --project odoo-mobile-client --env prod --action logs-docker   # log del contenedor
+odoo-service --project odoo-mobile-client-v20 --env prod --action logs          # log de Odoo
+odoo-service --project odoo-mobile-client-v20 --env prod --action logs-docker   # log del contenedor
 
 # Actualizar módulos
-odoo-service --project odoo-mobile-client --env prod --action update --module <modulo>
-odoo-service --project odoo-mobile-client --env prod --action update-all
+odoo-service --project odoo-mobile-client-v20 --env prod --action update --module <modulo>
+odoo-service --project odoo-mobile-client-v20 --env prod --action update-all
 
 # Backup / restauración
-backup-odoo  --project odoo-mobile-client --env prod
-restore-odoo --project odoo-mobile-client --env prod --dump <archivo.sql> --stop
+backup-odoo  --project odoo-mobile-client-v20 --env prod
+restore-odoo --project odoo-mobile-client-v20 --env prod --dump <archivo.sql> --stop
 ```
 
 `update` y `update-all` corren Odoo con `--stop-after-init`; el script reinicia el
@@ -107,7 +108,7 @@ Se colocan en `addons/`, montado como `/mnt/extra-addons`. Tras agregar o modifi
 un módulo:
 
 ```bash
-odoo-service --project odoo-mobile-client --env prod --action update --module <modulo>
+odoo-service --project odoo-mobile-client-v20 --env prod --action update --module <modulo>
 ```
 
 Dependencias Python extra: agrégalas a `etc/requirements.txt` — `entrypoint.sh` las
@@ -120,8 +121,8 @@ instala en cada arranque del contenedor.
 | Campo | Valor |
 |---|---|
 | Esquema | `http` |
-| Host de reenvío | `odoo-mobile-client-odoo19` |
-| Puerto | `8101` |
+| Host de reenvío | `odoo-mobile-client-v20-odoo20` |
+| Puerto | `8102` |
 | Websockets | activado |
 | Forzar SSL / HTTP/2 | activado |
 
@@ -129,7 +130,7 @@ Ubicación personalizada para el chat:
 
 ```nginx
 location /websocket {
-    proxy_pass http://odoo-mobile-client-odoo19:8201/websocket;
+    proxy_pass http://odoo-mobile-client-v20-odoo20:8202/websocket;
     proxy_http_version 1.1;
     proxy_set_header Upgrade $http_upgrade;
     proxy_set_header Connection "upgrade";

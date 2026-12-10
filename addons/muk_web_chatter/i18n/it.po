@@ -1,6 +1,3 @@
-# Translation of Odoo Server.
-# This file contains the translation of the following modules:
-# 	* muk_web_chatter
 #
 msgid ""
 msgstr ""
@@ -17,9 +14,15 @@ msgstr ""
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/core/recipients_list/recipients_list.js:0
-msgid "%(recipientCount)s more"
-msgstr "%(recipientCount)s altri"
+#: code:addons/muk_web_chatter/static/src/core/web/recipients_input.js:0
+msgid "%(followersCount)s Internal Followers"
+msgstr "%(followersCount)s follower interni"
+
+#. module: muk_web_chatter
+#. odoo-javascript
+#: code:addons/muk_web_chatter/static/src/core/web/recipients_input.js:0
+msgid "1 Internal Follower"
+msgstr "1 follower interno"
 
 #. module: muk_web_chatter
 #: model:ir.model.fields.selection,name:muk_web_chatter.selection__res_users__chatter_position__bottom
@@ -33,13 +36,14 @@ msgstr "Posizione chatter"
 
 #. module: muk_web_chatter
 #: model:ir.model.fields,field_description:muk_web_chatter.field_ir_http__display_name
+#: model:ir.model.fields,field_description:muk_web_chatter.field_mail_thread__display_name
 #: model:ir.model.fields,field_description:muk_web_chatter.field_res_users__display_name
 msgid "Display Name"
 msgstr "Nome visualizzato"
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/chatter.xml:0
+#: code:addons/muk_web_chatter/static/src/chatter/web/chatter.xml:0
 msgid "External"
 msgstr "Esterno"
 
@@ -50,43 +54,44 @@ msgstr "Instradamento HTTP"
 
 #. module: muk_web_chatter
 #: model:ir.model.fields,field_description:muk_web_chatter.field_ir_http__id
+#: model:ir.model.fields,field_description:muk_web_chatter.field_mail_thread__id
 #: model:ir.model.fields,field_description:muk_web_chatter.field_res_users__id
 msgid "ID"
 msgstr "ID"
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/chatter.xml:0
+#: code:addons/muk_web_chatter/static/src/chatter/web/chatter.xml:0
 msgid "Internal"
 msgstr "Interno"
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/chatter.xml:0
+#: code:addons/muk_web_chatter/static/src/core/web/recipients_input.js:0
+msgid "Internal followers only"
+msgstr "Solo follower interni"
+
+#. module: muk_web_chatter
+#. odoo-javascript
+#: code:addons/muk_web_chatter/static/src/chatter/web/chatter.xml:0
 msgid "Note"
 msgstr "Nota"
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/composer.js:0
+#: code:addons/muk_web_chatter/static/src/chatter/web/composer.js:0
 msgid "Send"
 msgstr "Invia"
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/composer.js:0
+#: code:addons/muk_web_chatter/static/src/chatter/web/composer.js:0
 msgid "Send a message to internal followers..."
 msgstr "Invia un messaggio ai follower interni..."
 
 #. module: muk_web_chatter
 #. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/core/recipients_list/recipients_list.xml:0
-msgid "Show all recipients"
-msgstr "Mostra tutti i destinatari"
-
-#. module: muk_web_chatter
-#. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/chatter/chatter.xml:0
+#: code:addons/muk_web_chatter/static/src/chatter/web/chatter.xml:0
 msgid "Show/Hide Notifications"
 msgstr "Mostra/Nascondi notifiche"
 
@@ -96,12 +101,12 @@ msgid "Side"
 msgstr "Lato"
 
 #. module: muk_web_chatter
+#. odoo-javascript
+#: code:addons/muk_web_chatter/static/src/core/web/recipients_input.js:0
+msgid "Unnamed"
+msgstr "Senza nome"
+
+#. module: muk_web_chatter
 #: model:ir.model,name:muk_web_chatter.model_res_users
 msgid "User"
 msgstr "Utente"
-
-#. module: muk_web_chatter
-#. odoo-javascript
-#: code:addons/muk_web_chatter/static/src/core/recipients_list/recipients_list.js:0
-msgid "no email address"
-msgstr "nessun indirizzo e-mail"

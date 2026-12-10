@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Layout de login, registro y restablecer contraseña con el estilo
+         configurado. El formulario (t-out="0") es el del núcleo; sin estilo
+         configurado se usa el layout original. -->
+    <template id="login_layout" inherit_id="web.login_layout" name="Pachedev Login Layout" priority="30">
+        <xpath expr="t[@t-call]" position="attributes">
+            <attribute name="t-if">not pdev_login_style</attribute>
+        </xpath>
+        <xpath expr="t[@t-call]" position="after">
+            <t t-else="" t-call="web.frontend_layout"
+                html_data="{'style': 'height: 100%;'}"
+                body_classname.f="bg-100"
+                no_header="True"
+                no_footer="True"
+                head="head">
+                <t t-set="theme" t-value="pdev_theme"/>
+                <div t-attf-class="pdev-auth pdev-auth-#{pdev_login_style}"
+                    t-attf-style="--pdev-accent: #{theme['accent_color']}; --pdev-card-bg: #{theme['card_background']}; --pdev-card-opacity: #{theme['card_opacity']}; background-color: #{theme['background_color']}; background-image: linear-gradient(rgba(#{theme['gradient_top']}, #{theme['gradient_top_opacity']}%), rgba(#{theme['gradient_bottom']}, #{theme['gradient_bottom_opacity']}%))#{', url(%s)' % theme['background_src'] if theme['background_src'] else ''};">
+                    <div t-if="theme['video']" class="pdev-auth-video">
+                        <iframe t-attf-src="https://www.youtube.com/embed/#{theme['video']}?autoplay=1&amp;mute=1&amp;loop=1&amp;controls=0&amp;disablekb=1&amp;modestbranding=1&amp;rel=0&amp;playlist=#{theme['video']}"
+                            title="Video" frameborder="0" allow="autoplay"
+                            referrerpolicy="strict-origin-when-cross-origin"/>
+                    </div>
+                    <div t-attf-class="card border-0 pdev-auth-card {{login_card_classes}} o_database_list">
+                        <div class="card-body">
+                            <div class="text-center pb-3 border-bottom mb-4">
+                                <img t-attf-src="/web/binary/company_logo{{ '?dbname='+db if db else '' }}"
+                                    alt="Logo" style="max-height:120px; max-width: 100%; width:auto"/>
+                            </div>
+                            <t t-out="0"/>
+                            <div class="text-center small mt-4 pt-3 border-top" t-if="not disable_footer">
+                                <t t-if="not disable_database_manager">
+                                    <a class="border-end pe-2 me-1" href="/web/database/manager">Manage Databases</a>
+                                </t>
+                                <a href="https://pachedev.com?utm_source=pdev_general_utilities&amp;utm_medium=auth"
+                                    target="_blank">Powered by <span class="powered-by-pdev">Pachedev</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </t>
+        </xpath>
+    </template>
+
+    <!-- Login: "Restablecer contraseña" y "¿No tienes una cuenta?" van debajo
+         del botón de inicio de sesión, centrados (el núcleo pone el primero
+         junto a la etiqueta de la contraseña). -->
+    <template id="login_links" inherit_id="auth_signup.login" name="Pachedev Login Links">
+        <xpath expr="//a[@t-if='reset_password_enabled']" position="replace"/>
+        <xpath expr="//a[@t-if='signup_enabled']" position="replace">
+            <div t-if="signup_enabled or reset_password_enabled"
+                class="pdev-auth-links mt-3 d-flex flex-column align-items-center gap-1 small">
+                <a t-if="signup_enabled" t-attf-href="/web/signup?{{ keep_query() }}">Don't have an account?</a>
+                <a t-if="reset_password_enabled" t-attf-href="/web/reset_password?{{ keep_query() }}">Reset Password</a>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- Restablecer contraseña: correo con placeholder (la etiqueta se oculta
+         con el estilo) y "Volver a inicio de sesión" centrado. -->
+    <template id="reset_password_layout" inherit_id="auth_signup.reset_password" name="Pachedev Reset Password">
+        <xpath expr="//label[@for='login']" position="attributes">
+            <attribute name="class">form-label</attribute>
+        </xpath>
+        <xpath expr="//input[@name='login']" position="attributes">
+            <attribute name="placeholder">Email</attribute>
+        </xpath>
+        <xpath expr="//form//a[@t-if='not token']/.." position="attributes">
+            <attribute name="class">pdev-auth-links mt-3 d-flex flex-column align-items-center gap-1 small</attribute>
+        </xpath>
+    </template>
+
+    <!-- Registro: placeholders descriptivos (la etiqueta se oculta con el estilo). -->
+    <template id="signup_layout" inherit_id="auth_signup.signup" name="Pachedev Sign Up">
+        <xpath expr="//input[@name='name']" position="attributes">
+            <attribute name="placeholder">Your Name</attribute>
+        </xpath>
+        <xpath expr="//input[@name='login']" position="attributes">
+            <attribute name="placeholder">Email</attribute>
+        </xpath>
+    </template>
+
+    <template id="signup_fields" inherit_id="auth_signup.fields" name="Pachedev Sign Up Fields">
+        <xpath expr="//input[@name='password']" position="attributes">
+            <attribute name="placeholder">Password</attribute>
+        </xpath>
+        <xpath expr="//input[@name='confirm_password']" position="attributes">
+            <attribute name="placeholder">Confirm Password</attribute>
+        </xpath>
+    </template>
+
+    <!-- Oculta el botón de passkey si así se configuró. -->
+    <template id="login_oauth_passkey" inherit_id="auth_passkey.auth_passkey_login_oauth" name="Pachedev Passkey Toggle">
+        <xpath expr="//t[@t-set='passkey_btn']" position="after">
+            <t t-if="pdev_disable_passkey" t-set="passkey_btn" t-value="[]"/>
+        </xpath>
+    </template>
+</odoo>

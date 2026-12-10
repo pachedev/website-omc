@@ -4,16 +4,35 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0-20260609\n"
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-03 16:46+0000\n"
-"PO-Revision-Date: 2026-08-03 16:46+0000\n"
+"POT-Creation-Date: 2026-12-10 15:37+0000\n"
+"PO-Revision-Date: 2026-12-10 15:37+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
+"Language: es_MX\n"
 "Plural-Forms: \n"
+
+#. module: omc_website
+#: model:ir.module.module,description:base.module_omc_website
+msgid ""
+"\n"
+"Marketing site for Odoo Mobile Client (OMC):\n"
+"home, how it works, free vs advanced, use cases, pricing,\n"
+"download, FAQ, contact, privacy policy and terms & conditions.\n"
+"\n"
+"Brand identity: 'omc-1' palette with color combinations, design tokens\n"
+"and own header, footer and snippet styles on top of Odoo's default layout.\n"
+"\n"
+"Contact: own form (/contactus) with honeypot, Cloudflare Turnstile,\n"
+"privacy consent and an internal lead pipeline with manual conversion\n"
+"to CRM (when crm is installed).\n"
+"\n"
+"English source copy, Spanish (es_MX) translations via i18n.\n"
+msgstr ""
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
@@ -30,6 +49,56 @@ msgstr ""
 "(compra única) para Advanced, que instala por ti el módulo base gratuito. La"
 " app Advanced es una descarga gratuita — la licencia del módulo es el único "
 "costo, y es tuya para siempre."
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_contact
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_contact_thanks
+msgid "/contactus-thank-you"
+msgstr "/contactus-thank-you"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_download
+msgid "/download"
+msgstr "/download"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_faq
+msgid "/faq"
+msgstr "/faq"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_free_vs_advanced
+msgid "/free-vs-advanced"
+msgstr "/free-vs-advanced"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_how_it_works
+msgid "/how-it-works"
+msgstr "/how-it-works"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_pricing
+msgid "/pricing"
+msgstr "/pricing"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_privacy
+msgid "/privacy"
+msgstr "/privacy"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_terms
+msgid "/terms"
+msgstr "/terms"
+
+#. module: omc_website
+#: model:website.page,url:omc_website.page_use_cases
+msgid "/use-cases"
+msgstr "/use-cases"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_privacy
@@ -132,370 +201,273 @@ msgid "9. Changes to these Terms"
 msgstr "9. Cambios a estos Términos"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Approve time off, expenses and "
-"purchases anywhere"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Aprueba vacaciones, gastos y "
-"compras desde donde estés"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Check stock by product or "
-"location"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Consulta existencias por "
-"producto o ubicación"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Customer contact details always "
-"at hand"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Datos de contacto de tus "
-"clientes siempre a la mano"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Dashboards and reports on your "
-"phone"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Tableros y reportes en tu "
-"teléfono"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Fewer errors from double data "
-"entry"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Menos errores por capturar dos "
-"veces"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Log hours the moment the work is"
-" done"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Registra horas justo al terminar"
-" el trabajo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Mobile CRM: leads, opportunities"
-" and activities"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>CRM móvil: leads, oportunidades "
-"y actividades"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Project updates visible to the "
-"whole team"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Avances de proyecto visibles "
-"para todo el equipo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Quotations and sales orders on "
-"the go"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Cotizaciones y pedidos de venta "
-"en movimiento"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Receive and transfer goods from "
-"the floor"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Recibe y transfiere mercancía "
-"desde el piso de almacén"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Scanning barcodes or documents "
-"is part of the job"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Escanear códigos de barras o "
-"documentos es parte del trabajo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Stay on top of every company you"
-" manage"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Mantén el control de cada "
-"empresa que administras"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Today's meetings and tasks at a "
-"glance"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Las reuniones y tareas del día "
-"de un vistazo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>Two saved servers are enough for"
-" you"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Con dos servidores guardados te "
-"alcanza"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You are rolling out Odoo to a "
-"whole team"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Vas a desplegar Odoo en todo un "
-"equipo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You mainly need to consult and "
-"update Odoo on the move"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Tu equipo sobre todo necesita "
-"consultar y actualizar Odoo en movimiento"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You need more than two servers, "
-"or your own branding"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Necesitas más de dos servidores,"
-" o tu propia identidad visual"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You run any Odoo from 12 to 20+"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Usas cualquier Odoo de 12 a 20+"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You want to start today at no "
-"cost"
-msgstr "<i class=\"fa fa-check text-primary me-2\"/>Quieres empezar hoy sin costo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid ""
-"<i class=\"fa fa-check text-primary me-2\"/>You want your people notified on"
-" their phone"
-msgstr ""
-"<i class=\"fa fa-check text-primary me-2\"/>Quieres que tu gente reciba "
-"avisos en su teléfono"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>Access all your Odoo apps from "
-"your phone"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Accede a todas tus aplicaciones "
-"de Odoo desde tu teléfono"
-
-#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
 msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>All your Odoo apps on your phone"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Todas tus aplicaciones de Odoo "
-"en tu teléfono"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Connected device management"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Gestión de dispositivos "
-"conectados"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Everything in Free"
-msgstr "<i class=\"fa fa-check text-success me-2\"/>Todo lo de Free"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Fingerprint or face unlock"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Desbloqueo con huella o rostro"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>Free server module on the Odoo "
-"App Store"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Módulo de servidor gratuito en "
-"la Odoo App Store"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>In-app branding and push "
-"notifications"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Personalización dentro de la app"
-" y notificaciones push"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>In-app branding: your colors, "
-"logo and company name"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Personalización dentro de la "
-"app: tus colores, logo y nombre de empresa"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>Push notifications for "
-"activities and messages"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Notificaciones push de "
-"actividades y mensajes"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid ""
-"<i class=\"fa fa-check text-success me-2\"/>QR onboarding, barcode and "
-"document scanners"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Alta por QR, escáner de códigos "
-"de barras y de documentos"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Save up to 2 Odoo servers"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Guarda hasta 2 servidores Odoo"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Unlimited saved servers"
-msgstr ""
-"<i class=\"fa fa-check text-success me-2\"/>Servidores guardados ilimitados"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 12 to 20+"
-msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 12 a 20+"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
-msgid "<i class=\"fa fa-check text-success me-2\"/>Works with Odoo 17 to 20+"
-msgstr "<i class=\"fa fa-check text-success me-2\"/>Funciona con Odoo 17 a 20+"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-msgid ""
-"<i class=\"fa fa-eye me-2\"/>\n"
+"<i class=\"oi me-2\" data-icon=\"visibility\"/>\n"
 "                                                    <span class=\"js_omc_label_show\">Show credentials</span>\n"
 "                                                    <span class=\"js_omc_label_hide d-none\">Hide credentials</span>"
-msgstr ""
-"<i class=\"fa fa-eye me-2\"/>\n"
-"                                                    <span class=\"js_omc_label_show\">Mostrar credenciales</span>\n"
-"                                                    <span class=\"js_omc_label_hide d-none\">Ocultar credenciales</span>"
+msgstr "<i class=\"oi me-2\" data-icon=\"visibility\"/>\n                                                    <span class=\"js_omc_label_show\">Mostrar credenciales</span>\n                                                    <span class=\"js_omc_label_hide d-none\">Ocultar credenciales</span>"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Approve time off, "
+"expenses and purchases anywhere"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Aprueba vacaciones, gastos y compras desde donde estés"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Check stock by "
+"product or location"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Consulta existencias por producto o ubicación"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Customer contact "
+"details always at hand"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Datos de contacto de tus clientes siempre a la mano"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Dashboards and "
+"reports on your phone"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Tableros y reportes en tu teléfono"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Fewer errors from "
+"double data entry"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Menos errores por capturar dos veces"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Log hours the moment "
+"the work is done"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Registra horas justo al terminar el trabajo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Mobile CRM: leads, "
+"opportunities and activities"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>CRM móvil: leads, oportunidades y actividades"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Project updates "
+"visible to the whole team"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Avances de proyecto visibles para todo el equipo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Quotations and sales "
+"orders on the go"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Cotizaciones y pedidos de venta en movimiento"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Receive and transfer "
+"goods from the floor"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Recibe y transfiere mercancía desde el piso de almacén"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Scanning barcodes or "
+"documents is part of the job"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Escanear códigos de barras o documentos es parte del trabajo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Stay on top of every "
+"company you manage"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Mantén el control de cada empresa que administras"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Today's meetings and "
+"tasks at a glance"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Las reuniones y tareas del día de un vistazo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Two saved servers are"
+" enough for you"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Con dos servidores guardados te alcanza"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You are rolling out "
+"Odoo to a whole team"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Vas a desplegar Odoo en todo un equipo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You mainly need to "
+"consult and update Odoo on the move"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Tu equipo sobre todo necesita consultar y actualizar Odoo en movimiento"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You need more than "
+"two servers, or your own branding"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Necesitas más de dos servidores, o tu propia identidad visual"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You run any Odoo from"
+" 12 to 20+"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Usas cualquier Odoo de 12 a 20+"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You want to start "
+"today at no cost"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Quieres empezar hoy sin costo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
+msgid ""
+"<i class=\"oi text-primary me-2\" data-icon=\"check\"/>You want your people "
+"notified on their phone"
+msgstr "<i class=\"oi text-primary me-2\" data-icon=\"check\"/>Quieres que tu gente reciba avisos en su teléfono"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Access all your Odoo "
+"apps from your phone"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Accede a todas tus aplicaciones de Odoo desde tu teléfono"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>All your Odoo apps on"
+" your phone"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Todas tus aplicaciones de Odoo en tu teléfono"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Connected device "
+"management"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Gestión de dispositivos conectados"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Everything in Free"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Todo lo de Free"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Fingerprint or face "
+"unlock"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Desbloqueo con huella o rostro"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Free server module on"
+" the Odoo App Store"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Módulo de servidor gratuito en la Odoo App Store"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>In-app branding and "
+"push notifications"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Personalización dentro de la app y notificaciones push"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>In-app branding: your"
+" colors, logo and company name"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Personalización dentro de la app: tus colores, logo y nombre de empresa"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Push notifications "
+"for activities and messages"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Notificaciones push de actividades y mensajes"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>QR onboarding, "
+"barcode and document scanners"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Alta por QR, escáner de códigos de barras y de documentos"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Save up to 2 Odoo "
+"servers"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Guarda hasta 2 servidores Odoo"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Unlimited saved servers"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Servidores guardados ilimitados"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Works with Odoo 12 to"
+" 20+"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Funciona con Odoo 12 a 20+"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+#: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
+msgid ""
+"<i class=\"oi text-success me-2\" data-icon=\"check\"/>Works with Odoo 17 to"
+" 20+"
+msgstr "<i class=\"oi text-success me-2\" data-icon=\"check\"/>Funciona con Odoo 17 a 20+"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
 msgid ""
-"<i class=\"fa fa-lock\"/>\n"
+"<i class=\"oi\" data-icon=\"lock\"/>\n"
 "                                                <small>Your data stays on your server</small>"
-msgstr ""
-"<i class=\"fa fa-lock\"/>\n"
-"                                                <small>Tus datos se quedan en tu servidor</small>"
+msgstr "<i class=\"oi\" data-icon=\"lock\"/>\n                                                <small>Tus datos se quedan en tu servidor</small>"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
 msgid ""
-"<i class=\"fa fa-mobile\"/>\n"
-"                                                <small>Android and iOS</small>"
-msgstr ""
-"<i class=\"fa fa-mobile\"/>\n"
-"                                                <small>Android y iOS</small>"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_home
-msgid ""
-"<i class=\"fa fa-plug\"/>\n"
+"<i class=\"oi\" data-icon=\"power\"/>\n"
 "                                                <small>Works with your existing Odoo</small>"
-msgstr ""
-"<i class=\"fa fa-plug\"/>\n"
-"                                                <small>Funciona con tu Odoo actual</small>"
+msgstr "<i class=\"oi\" data-icon=\"power\"/>\n                                                <small>Funciona con tu Odoo actual</small>"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+#: model_terms:ir.ui.view,arch_db:omc_website.view_home
 msgid ""
-"<select class=\"form-select\" id=\"omcInquiryType\" name=\"inquiry_type\">\n"
-"                                                            <option value=\"sales\">Buying or licensing (sales)</option>\n"
-"                                                            <option value=\"support\">Using the app (support)</option>\n"
-"                                                            <option value=\"other\" selected=\"selected\">Something else</option>\n"
-"                                                        </select>"
-msgstr ""
-"<select class=\"form-select\" id=\"omcInquiryType\" name=\"inquiry_type\">\n"
-"                                                            <option value=\"sales\">Compra o licenciamiento (ventas)</option>\n"
-"                                                            <option value=\"support\">Uso de la app (soporte)</option>\n"
-"                                                            <option value=\"other\" selected=\"selected\">Otra cosa</option>\n"
-"                                                        </select>"
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
-msgid ""
-"<select class=\"form-select\" id=\"omcOdooVersion\" name=\"odoo_version\">\n"
-"                                                            <option value=\"\">— Select an option —</option>\n"
-"                                                            <option value=\"20\">Odoo 20</option>\n"
-"                                                            <option value=\"19\">Odoo 19</option>\n"
-"                                                            <option value=\"18\">Odoo 18</option>\n"
-"                                                            <option value=\"17\">Odoo 17</option>\n"
-"                                                            <option value=\"16\">Odoo 16</option>\n"
-"                                                            <option value=\"15\">Odoo 15</option>\n"
-"                                                            <option value=\"14 or older\">Odoo 14 or older</option>\n"
-"                                                            <option value=\"unknown\">I am not sure</option>\n"
-"                                                            <option value=\"none\">I don't have Odoo yet</option>\n"
-"                                                        </select>"
-msgstr ""
-"<select class=\"form-select\" id=\"omcOdooVersion\" name=\"odoo_version\">\n"
-"                                                            <option value=\"\">— Selecciona una opción —</option>\n"
-"                                                            <option value=\"20\">Odoo 20</option>\n"
-"                                                            <option value=\"19\">Odoo 19</option>\n"
-"                                                            <option value=\"18\">Odoo 18</option>\n"
-"                                                            <option value=\"17\">Odoo 17</option>\n"
-"                                                            <option value=\"16\">Odoo 16</option>\n"
-"                                                            <option value=\"15\">Odoo 15</option>\n"
-"                                                            <option value=\"14 or older\">Odoo 14 o anterior</option>\n"
-"                                                            <option value=\"unknown\">No estoy seguro</option>\n"
-"                                                            <option value=\"none\">Aún no tengo Odoo</option>\n"
-"                                                        </select>"
+"<i class=\"oi\" data-icon=\"smartphone\"/>\n"
+"                                                <small>Android and iOS</small>"
+msgstr "<i class=\"oi\" data-icon=\"smartphone\"/>\n                                                <small>Android y iOS</small>"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
@@ -507,46 +479,46 @@ msgstr ""
 "spacing:.08em;\">Funciona con el Odoo que ya usas</small>"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_download
-msgid "<span class=\"fa fa-android me-2\"/>Get Advanced on Google Play"
-msgstr "<span class=\"fa fa-android me-2\"/>Consigue Advanced en Google Play"
+#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
+msgid "<span class=\"oi me-2\" data-icon=\"coffee\"/>Support the project"
+msgstr "<span class=\"oi me-2\" data-icon=\"coffee\"/>Apoya el proyecto"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
-msgid "<span class=\"fa fa-android me-2\"/>Get Free on Google Play"
-msgstr "<span class=\"fa fa-android me-2\"/>Consigue Free en Google Play"
+msgid "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Get Advanced on Google Play"
+msgstr "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Consigue Advanced en Google Play"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_download
+msgid "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Get Free on Google Play"
+msgstr "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Consigue Free en Google Play"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
-msgid "<span class=\"fa fa-android me-2\"/>Google Play"
-msgstr "<span class=\"fa fa-android me-2\"/>Google Play"
+msgid "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Google Play"
+msgstr "<span class=\"oi me-2\" data-icon=\"oi_android\"/>Google Play"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
-msgid "<span class=\"fa fa-apple me-2\"/>App Store"
-msgstr "<span class=\"fa fa-apple me-2\"/>App Store"
+msgid "<span class=\"oi me-2\" data-icon=\"oi_apple\"/>App Store"
+msgstr "<span class=\"oi me-2\" data-icon=\"oi_apple\"/>App Store"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
-msgid "<span class=\"fa fa-apple me-2\"/>App Store — coming soon"
-msgstr "<span class=\"fa fa-apple me-2\"/>App Store — muy pronto"
+msgid "<span class=\"oi me-2\" data-icon=\"oi_apple\"/>App Store — coming soon"
+msgstr "<span class=\"oi me-2\" data-icon=\"oi_apple\"/>App Store — muy pronto"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid "<span class=\"fa fa-check text-success\" title=\"Included\"/>"
+msgid "<span class=\"oi text-muted\" data-icon=\"remove\" title=\"Not included\"/>"
 msgstr "<span class=\"fa fa-check text-success\" title=\"Incluido\"/>"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
-msgid "<span class=\"fa fa-coffee me-2\"/>Support the project"
-msgstr "<span class=\"fa fa-coffee me-2\"/>Apoya el proyecto"
-
-#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
-msgid "<span class=\"fa fa-minus text-muted\" title=\"Not included\"/>"
-msgstr "<span class=\"fa fa-minus text-muted\" title=\"No incluido\"/>"
+msgid "<span class=\"oi text-success\" data-icon=\"check\" title=\"Included\"/>"
+msgstr "<span class=\"fa fa-check text-success\" title=\"Incluido\"/>"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.affiliate_cta
@@ -733,6 +705,11 @@ msgid "Activity Exception Decoration"
 msgstr ""
 
 #. module: omc_website
+#: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__activity_plans_ids
+msgid "Activity Plans"
+msgstr ""
+
+#. module: omc_website
 #: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__activity_state
 msgid "Activity State"
 msgstr ""
@@ -741,6 +718,11 @@ msgstr ""
 #: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__activity_type_icon
 msgid "Activity Type Icon"
 msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
+msgid "Add server screen to connect the app to a company Odoo server"
+msgstr "Pantalla para agregar el servidor Odoo de la empresa en la app"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -851,6 +833,11 @@ msgstr ""
 "Dueño de negocio revisando tableros y reportes de Odoo en un smartphone"
 
 #. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Buying or licensing (sales)"
+msgstr "Compra o licenciamiento (ventas)"
+
+#. module: omc_website
 #: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__crm_lead_id
 msgid "CRM Lead ID"
 msgstr "ID del lead en CRM"
@@ -953,11 +940,6 @@ msgid "Connected device management"
 msgstr "Gestión de dispositivos conectados"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid "Add server screen to connect the app to a company Odoo server"
-msgstr "Pantalla para agregar el servidor Odoo de la empresa en la app"
-
-#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
 msgid "Consultant logging timesheets and project tasks in Odoo from a phone"
 msgstr ""
@@ -992,6 +974,12 @@ msgid "Contact Leads"
 msgstr "Contactos"
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_contact_thanks
+msgid "Contact thanks"
+msgstr ""
+
+#. module: omc_website
+#: model:website.page,name:omc_website.page_contact
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 #: model_terms:ir.ui.view,arch_db:omc_website.view_contact
 #: model_terms:ir.ui.view,arch_db:omc_website.view_faq
@@ -1108,6 +1096,11 @@ msgid "Don't have Odoo yet?"
 msgstr "¿Aún no tienes Odoo?"
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_download
+msgid "Download"
+msgstr ""
+
+#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
 msgid "Download Advanced"
 msgstr "Descargar Advanced"
@@ -1137,11 +1130,11 @@ msgid "Download page"
 msgstr "Página de descargas"
 
 #. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.template_header_mobile_omc
+#: model_terms:ir.ui.view,arch_db:omc_website.template_header_omc
 #: model_terms:ir.ui.view,arch_db:omc_website.view_home
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 #: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
-#: model_terms:ir.ui.view,arch_db:omc_website.template_header_omc
-#: model_terms:ir.ui.view,arch_db:omc_website.template_header_mobile_omc
 msgid "Download the app"
 msgstr "Descarga la app"
 
@@ -1159,11 +1152,6 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 msgid "Download the app, or explore it first with our demo server."
 msgstr "Descarga la app, o explórala primero con nuestro servidor demo."
-
-#. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid "Odoo Mobile Client welcome screen on a smartphone"
-msgstr "Pantalla de bienvenida de Odoo Mobile Client en un smartphone"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -1232,6 +1220,7 @@ msgstr "Explora los casos de uso"
 
 #. module: omc_website
 #: model:ir.model.fields.selection,name:omc_website.selection__omc_affiliate_click__source__faq
+#: model:website.page,name:omc_website.page_faq
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 msgid "FAQ"
 msgstr "Preguntas frecuentes"
@@ -1268,11 +1257,6 @@ msgstr ""
 #. module: omc_website
 #: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
-
-#. module: omc_website
-#: model:ir.model.fields,help:omc_website.field_omc_contact_lead__activity_type_icon
-msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: omc_website
@@ -1366,6 +1350,7 @@ msgid "Free to download. Connects to the Odoo server you already have."
 msgstr "Gratis para descargar. Se conecta al servidor Odoo que ya tienes."
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_free_vs_advanced
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
 msgid "Free vs Advanced"
@@ -1442,6 +1427,11 @@ msgid "Has Message"
 msgstr ""
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_home
+msgid "Home"
+msgstr ""
+
+#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 msgid "How Odoo Mobile Client works"
 msgstr "Cómo funciona Odoo Mobile Client"
@@ -1453,6 +1443,7 @@ msgstr "¿Cómo obtengo soporte?"
 
 #. module: omc_website
 #: model:ir.model.fields.selection,name:omc_website.selection__omc_affiliate_click__source__how_it_works
+#: model:website.page,name:omc_website.page_how_it_works
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 msgid "How it works"
 msgstr "Cómo funciona"
@@ -1474,6 +1465,16 @@ msgstr ""
 "Cómo usan la app móvil de Odoo los equipos de ventas, almacenes, gerentes y "
 "consultores: CRM móvil, inventario en piso, aprobaciones y horas desde "
 "cualquier lugar."
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "I am not sure"
+msgstr "No estoy seguro"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "I don't have Odoo yet"
+msgstr "Aún no tengo Odoo"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_contact
@@ -1642,6 +1643,16 @@ msgid "Many questions are already answered in the"
 msgstr "Muchas preguntas ya están respondidas en las"
 
 #. module: omc_website
+#: model:ir.module.module,summary:base.module_omc_website
+msgid "Marketing website and contact leads for Odoo Mobile Client (OMC)"
+msgstr ""
+
+#. module: omc_website
+#: model:ir.model.fields,help:omc_website.field_omc_contact_lead__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: omc_website
 #: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__message
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_contact_lead_view_form
 msgid "Message"
@@ -1805,15 +1816,46 @@ msgid "OMC Odoo Affiliate Link"
 msgstr "Enlace de afiliado de Odoo"
 
 #. module: omc_website
-#: model:ir.ui.menu,name:omc_website.menu_omc_root
-#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
-msgid "Odoo Mobile Client"
-msgstr "Odoo Mobile Client"
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 14 or older"
+msgstr "Odoo 14 o anterior"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_home
-msgid "Odoo Mobile Client welcome and add server screens on smartphones"
-msgstr "Pantallas de bienvenida y de agregar servidor de Odoo Mobile Client en smartphones"
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 15"
+msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 16"
+msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 17"
+msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 18"
+msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 19"
+msgstr ""
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Odoo 20"
+msgstr ""
+
+#. module: omc_website
+#: model:ir.ui.menu,name:omc_website.menu_omc_root
+#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
+#: model_terms:ir.ui.view,arch_db:omc_website.template_header_brand_omc
+msgid "Odoo Mobile Client"
+msgstr "Odoo Mobile Client"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.affiliate_cta
@@ -1838,9 +1880,26 @@ msgstr ""
 "Odoo App Store."
 
 #. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_home
+msgid "Odoo Mobile Client welcome and add server screens on smartphones"
+msgstr ""
+"Pantallas de bienvenida y de agregar servidor de Odoo Mobile Client en "
+"smartphones"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
+msgid "Odoo Mobile Client welcome screen on a smartphone"
+msgstr "Pantalla de bienvenida de Odoo Mobile Client en un smartphone"
+
+#. module: omc_website
 #: model:ir.ui.view,website_meta_title:omc_website.view_home
 msgid "Odoo Mobile Client — The Odoo mobile app for your business"
 msgstr "Odoo Mobile Client — La app móvil de Odoo para tu negocio"
+
+#. module: omc_website
+#: model:ir.module.module,shortdesc:base.module_omc_website
+msgid "Odoo Mobile Client — Website"
+msgstr ""
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_use_cases
@@ -1951,6 +2010,11 @@ msgid "Pending"
 msgstr "Pendiente"
 
 #. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
+msgid "Phone notification with pending Odoo activities"
+msgstr "Notificación en el celular con actividades pendientes de Odoo"
+
+#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
 msgid "Pick the edition that fits your team"
 msgstr "Elige la edición que le queda a tu equipo"
@@ -1994,6 +2058,7 @@ msgstr ""
 "funciona para Free y para Advanced."
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_pricing
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 msgid "Pricing"
 msgstr "Precios"
@@ -2005,6 +2070,7 @@ msgstr ""
 "Precios — Apps gratuitas, módulo Advanced de pago único | Odoo Mobile Client"
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_privacy
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 #: model_terms:ir.ui.view,arch_db:omc_website.view_privacy
 msgid "Privacy Policy"
@@ -2222,8 +2288,8 @@ msgstr "Mira qué agrega Advanced"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_contact
-msgid "Send message <i class=\"fa fa-paper-plane ms-1\"/>"
-msgstr "Enviar mensaje <i class=\"fa fa-paper-plane ms-1\"/>"
+msgid "Send message <i class=\"oi oi-filled ms-1\" data-icon=\"send\"/>"
+msgstr "Enviar mensaje <i class=\"oi oi-filled ms-1\" data-icon=\"send\"/>"
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
@@ -2285,6 +2351,11 @@ msgstr ""
 "Quienes residan en jurisdicciones con leyes de protección de datos (como el "
 "RGPD) pueden ejercer sus derechos de acceso, rectificación y eliminación por"
 " el mismo canal."
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Something else"
+msgstr "Otro asunto"
 
 #. module: omc_website
 #: model:ir.model.fields,field_description:omc_website.field_omc_affiliate_click__source
@@ -2378,16 +2449,12 @@ msgid "Take your Odoo with you today"
 msgstr "Llévate tu Odoo contigo hoy"
 
 #. module: omc_website
-#: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
-msgid "Phone notification with pending Odoo activities"
-msgstr "Notificación en el celular con actividades pendientes de Odoo"
-
-#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 msgid "Terms &amp; Conditions"
 msgstr "Términos y Condiciones"
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_terms
 #: model_terms:ir.ui.view,arch_db:omc_website.view_terms
 msgid "Terms and Conditions"
 msgstr "Términos y Condiciones"
@@ -2713,6 +2780,7 @@ msgid "Use Odoo from your phone"
 msgstr "Usa Odoo desde tu celular"
 
 #. module: omc_website
+#: model:website.page,name:omc_website.page_use_cases
 #: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
 msgid "Use cases"
 msgstr "Casos de uso"
@@ -2727,6 +2795,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
 msgid "User"
 msgstr "Usuario"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "Using the app (support)"
+msgstr "Uso de la app (soporte)"
 
 #. module: omc_website
 #: model_terms:ir.actions.act_window,help:omc_website.omc_affiliate_click_action
@@ -2777,16 +2850,6 @@ msgstr ""
 #: code:addons/omc_website/models/omc_contact_lead.py:0
 msgid "Web: %s"
 msgstr "Web: %s"
-
-#. module: omc_website
-#: model:ir.model.fields,field_description:omc_website.field_omc_contact_lead__website_message_ids
-msgid "Website Messages"
-msgstr ""
-
-#. module: omc_website
-#: model:ir.model.fields,help:omc_website.field_omc_contact_lead__website_message_ids
-msgid "Website communication history"
-msgstr ""
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_pricing
@@ -3163,7 +3226,7 @@ msgstr "en tu servidor, disponible en la Odoo App Store."
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 msgid "odoo_mobile_client"
-msgstr "odoo_mobile_client"
+msgstr ""
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -3174,7 +3237,7 @@ msgstr "odoo_mobile_client (gratuito)"
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
 #: model_terms:ir.ui.view,arch_db:omc_website.view_how_it_works
 msgid "odoo_mobile_client_advanced"
-msgstr "odoo_mobile_client_advanced"
+msgstr ""
 
 #. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_free_vs_advanced
@@ -3212,6 +3275,22 @@ msgid "— Odoo Mobile Client."
 msgstr "— Odoo Mobile Client."
 
 #. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.view_contact
+msgid "— Select an option —"
+msgstr "— Selecciona una opción —"
+
+#. module: omc_website
 #: model_terms:ir.ui.view,arch_db:omc_website.view_download
 msgid "— we answer fast."
 msgstr "— respondemos rápido."
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
+msgid "Cookie preferences"
+msgstr "Preferencias de cookies"
+
+#. module: omc_website
+#: model_terms:ir.ui.view,arch_db:omc_website.omc_footer
+msgid "Update cookie preferences"
+msgstr "Actualizar preferencias de cookies"
+

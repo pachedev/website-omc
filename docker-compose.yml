@@ -1,8 +1,8 @@
 services:
 
-  odoo19:
+  odoo20:
     image: ${ODOO_IMAGE:?ODOO_IMAGE is not set in .env}
-    container_name: odoo-mobile-client-odoo19
+    container_name: odoo-mobile-client-v20-odoo20
     user: root
     restart: unless-stopped
 
@@ -23,10 +23,6 @@ services:
       - ./logs:/var/log/odoo
       - "${HOST_FILESTORE_PATH:?HOST_FILESTORE_PATH is not set in .env}:/var/lib/odoo/filestore"
       - "${HOST_SESSIONS_PATH:?HOST_SESSIONS_PATH is not set in .env}:/var/lib/odoo/sessions"
-
-    ports:
-      - "${ODOO_PORT}:${ODOO_PORT}"
-      - "${CHAT_PORT}:${CHAT_PORT}"
 
     tty: true
     entrypoint: ["/bin/bash", "-c", "chmod +x /entrypoint.sh && /entrypoint.sh --"]

@@ -4,27 +4,26 @@
  * The values render as readonly password inputs so they are not exposed at a
  * glance (or to naive scrapers reading the text nodes).
  */
-const EYE = "fa-eye";
-const EYE_OFF = "fa-eye-slash";
+const EYE = "visibility";
+const EYE_OFF = "visibility_off";
 
 const setIcon = (button, revealed) => {
     const icon = button.querySelector("i");
     if (!icon) {
         return;
     }
-    icon.classList.toggle(EYE, !revealed);
-    icon.classList.toggle(EYE_OFF, revealed);
+    icon.dataset.icon = revealed ? EYE : EYE_OFF;
 };
 
-const flash = (button, iconClass) => {
+const flash = (button, iconName) => {
     const icon = button.querySelector("i");
     if (!icon) {
         return;
     }
-    const original = icon.className;
-    icon.className = iconClass;
+    const original = icon.dataset.icon;
+    icon.dataset.icon = iconName;
     setTimeout(() => {
-        icon.className = original;
+        icon.dataset.icon = original;
     }, 1200);
 };
 
@@ -86,9 +85,9 @@ const setupDemoCredentials = () => {
             }
             try {
                 await copyValue(input.value);
-                flash(copy, "fa fa-check");
+                flash(copy, "check");
             } catch {
-                flash(copy, "fa fa-times");
+                flash(copy, "close");
             }
         }
     });

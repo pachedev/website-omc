@@ -7,24 +7,10 @@ class ResUsers(models.Model):
     """Add a per-user preference for the chatter position."""
 
     _inherit = 'res.users'
-
-    # ----------------------------------------------------------
-    # Properties
-    # ----------------------------------------------------------
-
-    @property
-    def SELF_READABLE_FIELDS(self) -> list[str]:
-        """Allow users to read their own chatter position."""
-        return super().SELF_READABLE_FIELDS + [
-            'chatter_position',
-        ]
-
-    @property
-    def SELF_WRITEABLE_FIELDS(self) -> list[str]:
-        """Allow users to write their own chatter position."""
-        return super().SELF_WRITEABLE_FIELDS + [
-            'chatter_position',
-        ]
+    _explanation = (
+        'Users also choose where the chatter is shown in form views: at the side or at'
+        ' the bottom.'
+    )
 
     # ----------------------------------------------------------
     # Fields
@@ -36,6 +22,8 @@ class ResUsers(models.Model):
             ('bottom', 'Bottom'),
         ],
         string='Chatter Position',
+        # Local: abajo por defecto (MuK trae 'side').
         default='bottom',
         required=True,
+        user_writeable=True,
     )

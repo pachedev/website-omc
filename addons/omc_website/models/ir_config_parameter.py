@@ -19,8 +19,7 @@ class IrConfigParameter(models.Model):
         effect after a restart of every worker.
         """
         if keys & WEBSITE_PARAMS:
-            self.env.registry.clear_cache("templates")
-            self.env.registry.clear_cache()
+            self.env.transaction.invalidate_ormcache("templates")
 
     @api.model_create_multi
     def create(self, vals_list):

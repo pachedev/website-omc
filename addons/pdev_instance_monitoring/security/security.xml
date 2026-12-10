@@ -24,5 +24,6 @@
         <field name="name">Monitoring administrator</field>
         <field name="privilege_id" ref="res_groups_privilege_pdev_monitoring"/>
         <field name="implied_ids" eval="[(4, ref('group_pdev_instance_monitoring_user'))]"/>
+        <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
     </record>
 </odoo>

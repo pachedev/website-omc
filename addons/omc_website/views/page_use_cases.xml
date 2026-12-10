@@ -30,9 +30,9 @@
                                         <h2 class="mb-3">Close deals between meetings</h2>
                                         <p>Your sales reps check customer history on the way in, update the opportunity on the way out, and send the quote from the parking lot. No more "I'll do it when I'm back at the office".</p>
                                         <ul class="list-unstyled mb-0">
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Mobile CRM: leads, opportunities and activities</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Quotations and sales orders on the go</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Customer contact details always at hand</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Mobile CRM: leads, opportunities and activities</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Quotations and sales orders on the go</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Customer contact details always at hand</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
@@ -53,9 +53,9 @@
                                         <h2 class="mb-3">Inventory answers without walking back to a desk</h2>
                                         <p>Stock levels, incoming receipts and internal transfers — right where the products are. Your warehouse staff validates operations on the spot instead of writing them down for later.</p>
                                         <ul class="list-unstyled mb-0">
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Check stock by product or location</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Receive and transfer goods from the floor</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Fewer errors from double data entry</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Check stock by product or location</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Receive and transfer goods from the floor</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Fewer errors from double data entry</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
@@ -76,9 +76,9 @@
                                         <h2 class="mb-3">Run the business from wherever you are</h2>
                                         <p>Sales figures before breakfast, an expense approval from the airport, a quick look at cash flow between calls. The business does not pause when you leave the office — neither should your visibility.</p>
                                         <ul class="list-unstyled mb-0">
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Dashboards and reports on your phone</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Approve time off, expenses and purchases anywhere</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Stay on top of every company you manage</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Dashboards and reports on your phone</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Approve time off, expenses and purchases anywhere</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Stay on top of every company you manage</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">
@@ -99,9 +99,9 @@
                                         <h2 class="mb-3">Your agenda and projects, next to your client</h2>
                                         <p>Consultants and field technicians live at the customer's site, not at their desk. Timesheets, project tasks and the day's schedule stay one tap away.</p>
                                         <ul class="list-unstyled mb-0">
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Today's meetings and tasks at a glance</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Log hours the moment the work is done</li>
-                                            <li class="mb-2"><i class="fa fa-check text-primary me-2"/>Project updates visible to the whole team</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Today's meetings and tasks at a glance</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Log hours the moment the work is done</li>
+                                            <li class="mb-2"><i class="oi text-primary me-2" data-icon="check"/>Project updates visible to the whole team</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-lg-5 text-center">

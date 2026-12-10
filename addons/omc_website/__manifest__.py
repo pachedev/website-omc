@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Odoo Mobile Client — Website',
-    'version': '19.0.2.1.2',
+    'version': '20.0.2.1.7',
     'category': 'Website',
     'summary': 'Marketing website and contact leads for Odoo Mobile Client (OMC)',
     'description': """
@@ -28,7 +28,7 @@ English source copy, Spanish (es_MX) translations via i18n.
     ],
     'data': [
         # Security
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         # Data (noupdate seeds)
         'data/demo_credentials.xml',
         # Backend views
@@ -64,6 +64,11 @@ English source copy, Spanish (es_MX) translations via i18n.
         # attach after the page had already been painted and scrolled.
         'web.assets_frontend_minimal': [
             'omc_website/static/src/js/header_scroll.js',
+        ],
+        # Odoo 20's Website Builder can receive the content iframe load event
+        # before its auxiliary fallback iframe has a document.
+        'web.assets_backend': [
+            'omc_website/static/src/js/website_builder_iframe_guard.js',
         ],
     },
     'post_init_hook': 'post_init_hook',

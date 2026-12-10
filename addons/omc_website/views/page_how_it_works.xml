@@ -96,21 +96,21 @@
                                 <div class="row g-4">
                                     <div class="col-12 col-md-4">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-puzzle-piece"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="extension"/></span>
                                             <h5>One module, one click</h5>
                                             <p class="mb-0">The connector module installs from the Odoo App Store like any other app. No servers to expose, no custom deployment.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-4">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-users"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi oi-filled" data-icon="group"/></span>
                                             <h5>Your permissions, respected</h5>
                                             <p class="mb-0">Everyone sees exactly what their Odoo user allows — nothing more, nothing less. Access control stays in your hands.</p>
                                         </div>
                                     </div>
                                     <div class="col-12 col-md-4">
                                         <div class="omc-card h-100 p-4">
-                                            <span class="omc-icon-box mb-3"><i class="fa fa-lock"/></span>
+                                            <span class="omc-icon-box mb-3"><i class="oi" data-icon="lock"/></span>
                                             <h5>Your data never leaves your server</h5>
                                             <p class="mb-0">The app talks only to the Odoo server you configure. We do not store, copy or route your business data anywhere else.</p>
                                         </div>

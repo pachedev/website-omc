@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+public_access_web_background_image,Background image: everyone reads,web.background.image,base.group_everyone,r,
+access_web_background_image,Background image: settings manage,web.background.image,base.group_system,crud,
+ir_ui_menu_rule_user,Restrict Menu from Users,ir.ui.menu,,crud,"[('restrict_user_ids', 'not in', user.id)]"

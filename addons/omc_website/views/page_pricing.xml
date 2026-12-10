@@ -27,11 +27,11 @@
                                             <div class="display-5 fw-bold my-3">$0</div>
                                             <p class="text-muted">Forever. For every user.</p>
                                             <ul class="list-unstyled text-start mt-4 mb-4">
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Access all your Odoo apps from your phone</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 12 to 20+</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Save up to 2 Odoo servers</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Fingerprint or face unlock</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Free server module on the Odoo App Store</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Access all your Odoo apps from your phone</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Works with Odoo 12 to 20+</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Save up to 2 Odoo servers</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Fingerprint or face unlock</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Free server module on the Odoo App Store</li>
                                             </ul>
                                             <a href="/download" class="btn btn-primary omc-pill w-100">Download now</a>
                                             <p class="small text-muted mt-3 mb-0">Need a third server, branding or notifications? <a href="/free-vs-advanced">Compare with Advanced</a>.</p>
@@ -43,13 +43,13 @@
                                             <div class="display-6 fw-bold my-3">One-time purchase</div>
                                             <p class="text-muted">For companies rolling Odoo out to their team.</p>
                                             <ul class="list-unstyled text-start mt-4 mb-4">
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Everything in Free</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Works with Odoo 17 to 20+</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Unlimited saved servers</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>In-app branding: your colors, logo and company name</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Push notifications for activities and messages</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>QR onboarding, barcode and document scanners</li>
-                                                <li class="mb-2"><i class="fa fa-check text-success me-2"/>Connected device management</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Everything in Free</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Works with Odoo 17 to 20+</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Unlimited saved servers</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>In-app branding: your colors, logo and company name</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Push notifications for activities and messages</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>QR onboarding, barcode and document scanners</li>
+                                                <li class="mb-2"><i class="oi text-success me-2" data-icon="check"/>Connected device management</li>
                                             </ul>
                                             <a href="/download" class="btn btn-primary omc-pill w-100">Download Advanced</a>
                                         </div>

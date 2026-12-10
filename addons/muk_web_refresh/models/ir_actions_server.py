@@ -1,12 +1,16 @@
 from __future__ import annotations
 
-from odoo import _, fields, models
+from odoo import fields, models
 
 
 class IrActionsServer(models.Model):
     """Add a server action type that broadcasts view reload requests."""
 
     _inherit = 'ir.actions.server'
+    _explanation = (
+        'Server actions also offer the "Reload Views" type, which asks every open web '
+        'client showing the chosen view types to reload them.'
+    )
 
     # ----------------------------------------------------------
     # Fields
@@ -28,18 +32,12 @@ class IrActionsServer(models.Model):
     )
 
     # ----------------------------------------------------------
-    # Helper
+    # Actions
     # ----------------------------------------------------------
 
-    def _generate_action_name(self) -> str:
-        """Return the default name for a reload-views action."""
-        if self.state == 'refresh':
-            return _('Reload Views')
-        return super()._generate_action_name()
-
-    def _run_action_refresh_multi(self, eval_context=None) -> None:
-        """Broadcast a view reload request over the bus."""
-        records = eval_context.get('records') or eval_context.get('record')
+    def _run_action_refresh_multi(self, eval_context: dict) -> None:
+        """Send a view reload request to internal users over the bus."""
+        records = eval_context['records'] or eval_context['record']
         message = {
             'model': self.model_id.model,
             'view_types': [
@@ -49,4 +47,6 @@ class IrActionsServer(models.Model):
             ],
             'rec_ids': records.ids if records else [],
         }
-        self.env['bus.bus']._sendone('broadcast', 'muk_web_refresh.reload', message)
+        self.env['bus.bus']._sendone(
+            self.env.ref('base.group_user'), 'muk_web_refresh.reload', message
+        )

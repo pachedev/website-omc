@@ -27,7 +27,7 @@ msgid "Apps Menu Background Image"
 msgstr "Image de fond du menu apps"
 
 #. module: muk_web_theme
-#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__theme_color_appsmenu_text
+#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__color_appsmenu_text_theme
 msgid "Apps Menu Text Color"
 msgstr "Couleur du texte du menu apps"
 
@@ -37,17 +37,17 @@ msgid "Apps Text"
 msgstr "Texte apps"
 
 #. module: muk_web_theme
-#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__theme_color_appbar_active
+#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__color_appbar_active_theme
 msgid "AppsBar Active Color"
 msgstr "AppsBar couleur active"
 
 #. module: muk_web_theme
-#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__theme_color_appbar_background
+#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__color_appbar_background_theme
 msgid "AppsBar Background Color"
 msgstr "AppsBar couleur de fond"
 
 #. module: muk_web_theme
-#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__theme_color_appbar_text
+#: model:ir.model.fields,field_description:muk_web_theme.field_res_config_settings__color_appbar_text_theme
 msgid "AppsBar Text Color"
 msgstr "AppsBar couleur du texte"
 

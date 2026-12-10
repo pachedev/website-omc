@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
-import base64
 import logging
 
-from odoo.tools import file_open
+from odoo.tools import BinaryBytes, file_open
 
 _logger = logging.getLogger(__name__)
 
@@ -26,6 +25,11 @@ HEADER_OPTIONS_OFF = (
     'website.header_call_to_action',
     'website.header_social_links',
 )
+FOOTER_OPTIONS_OFF = (
+    # Odoo appends this compact policy/preferences row below the footer. OMC
+    # exposes the same control in its Legal column instead.
+    'website.footer_cookie_policy_link',
+)
 LAYOUT_OPTIONS_ON = (
     'website.option_footer_scrolltop',
 )
@@ -35,7 +39,12 @@ def setup_header_options(env):
     """Switch Odoo's header/footer options to what the design uses, per site."""
     for website in env['website'].search([]):
         Site = website.with_context(website_id=website.id)
-        for key, active in [(k, False) for k in HEADER_OPTIONS_OFF] + [(k, True) for k in LAYOUT_OPTIONS_ON]:
+        options = (
+            [(k, False) for k in HEADER_OPTIONS_OFF]
+            + [(k, False) for k in FOOTER_OPTIONS_OFF]
+            + [(k, True) for k in LAYOUT_OPTIONS_ON]
+        )
+        for key, active in options:
             view = Site.viewref(key, raise_if_not_found=False)
             if view and view.active != active:
                 view.with_context(website_id=website.id).write({'active': active})
@@ -46,6 +55,7 @@ ODOO_DEFAULT_PAGES = [
     ('website.homepage_page', 'omc_website.page_home', '/odoo-default-home'),
     ('website.contactus_page', 'omc_website.page_contact', '/odoo-default-contactus'),
     ('website.contactus_thanks', 'omc_website.page_contact_thanks', '/odoo-default-contactus-thank-you'),
+    ('website.privacy_policy_page', 'omc_website.page_privacy', '/odoo-default-privacy'),
 ]
 # Odoo resets this one (not `noupdate`) on every update of `website`: our page
 # is tied to the site instead, and site pages are served before generic ones.
@@ -60,13 +70,23 @@ def retire_odoo_default_pages(env):
     and they win over our pages on the same URL. Kept unpublished, unindexed
     and on another URL, updates leave them alone."""
     website = env['website'].search([], limit=1)
+    languages = env['res.lang'].search([('active', '=', True)])
     for odoo_xmlid, our_xmlid, new_url in ODOO_DEFAULT_PAGES:
         odoo_page = env.ref(odoo_xmlid, raise_if_not_found=False)
         our_page = env.ref(our_xmlid, raise_if_not_found=False)
         if not odoo_page or not our_page or odoo_page == our_page:
             continue
-        if odoo_page.url == our_page.url or odoo_page.is_published:
-            odoo_page.write({'url': new_url, 'is_published': False, 'website_indexed': False})
+        moved = False
+        for language in languages:
+            default_page = odoo_page.with_context(lang=language.code)
+            site_page = our_page.with_context(lang=language.code)
+            if default_page.url == site_page.url:
+                default_page.url = new_url
+                moved = True
+        if odoo_page.is_published:
+            odoo_page.write({'is_published': False, 'website_indexed': False})
+            moved = True
+        if moved:
             _logger.info('omc_website: Odoo page %s moved to %s and unpublished.', odoo_xmlid, new_url)
         if our_xmlid in PIN_TO_SITE and website and not our_page.website_id:
             our_page.website_id = website
@@ -90,42 +110,29 @@ def remove_duplicate_menus(env):
                 seen.add(key)
 
 
-def use_default_header(env):
-    """Turn off theme_nextbiz header/footer templates and turn on Odoo's default
-    header for every site (the module's own header inherits from it)."""
-    View = env['ir.ui.view'].with_context(active_test=False)
-    theme_layouts = View.search([
-        ('key', '=like', 'theme_nextbiz.%'),
-        ('active', '=', True),
-        '|', ('key', 'ilike', 'header'), ('key', 'ilike', 'footer'),
-    ])
-    theme_layouts.write({'active': False})
-    for website in env['website'].search([]):
-        view = website.with_context(website_id=website.id).viewref(
-            'website.template_header_default', raise_if_not_found=False)
-        if view and not view.active:
-            view.with_context(website_id=website.id).write({'active': True})
-
-
 def apply_style_values(env):
     """Palette, fonts and layout through the editor's own mechanism.
 
     Same approach as the Website customize panel: the values are persisted as
     an SCSS customization (user_values.scss).
     """
-    env['website.assets'].make_scss_customization(
-        '/website/static/src/scss/options/user_values.scss',
-        {
-            'color-palettes-name': "'omc-1'",
-            'font': "'Lato'",
-            'headings-font': "'Raleway'",
-            'navbar-font': "'Lato'",
-            'buttons-font': "'Lato'",
-            'header-template': "'default'",
-            'footer-template': "'default'",
-            'footer-scrolltop': 'true',
-        },
-    )
+    values = {
+        'color-palettes-name': "'omc-1'",
+        'font': "'Lato'",
+        'headings-font': "'Raleway'",
+        'navbar-font': "'Lato'",
+        'buttons-font': "'Lato'",
+        'header-template': "'default'",
+        'footer-template': "'default'",
+        'footer-scrolltop': 'true',
+    }
+    # Website assets are scoped. Calling this without ``website_id`` creates
+    # a global replacement; a later Website configurator run then adds a
+    # site-specific replacement for the same file and asset resolution fails.
+    for website in env['website'].search([]):
+        env['website.assets'].with_context(website_id=website.id).make_scss_customization(
+            '/website/static/src/scss/options/user_values.scss', values.copy(),
+        )
 
 
 # PNG rendered from the master SVG artwork (kept outside the module): mail clients do not
@@ -141,8 +148,49 @@ def set_brand_images(env):
     vals = {}
     for field, path in BRAND_IMAGES.items():
         with file_open(path, 'rb') as f:
-            vals[field] = base64.b64encode(f.read())
+            vals[field] = BinaryBytes(f.read(), filename=path.rsplit('/', 1)[-1])
     env['website'].search([]).write(vals)
+
+
+def setup_homepage(env):
+    """Use the site's root page created by Website to render the OMC home.
+
+    Odoo 20 creates a website-specific page for ``/`` during website setup.
+    It takes precedence over a generic ``website.page`` with the same URL, so
+    this site page must point to our view instead of Odoo's empty starter page.
+    """
+    Page = env['website.page']
+    home = env.ref('omc_website.page_home')
+    for website in env['website'].search([]):
+        language = website.default_lang_id.code
+        site_home = Page.with_context(lang=language).search([
+            ('website_id', '=', website.id),
+            ('url', '=', '/'),
+        ], limit=1)
+        if site_home:
+            site_home.write({
+                'view_id': home.view_id.id,
+                'is_published': True,
+                'website_indexed': True,
+                'website_meta_title': home.website_meta_title,
+                'website_meta_description': home.website_meta_description,
+            })
+        elif not home.website_id:
+            home.website_id = website
+
+        # Website setup can leave a second, unreferenced root page behind.
+        # It may render the same view, but two published ``/`` pages are poor
+        # SEO hygiene and make future homepage selection ambiguous.
+        duplicate_homes = Page.with_context(lang=language).search([
+            ('id', '!=', home.id),
+            ('website_id', 'in', [False, website.id]),
+            ('url', '=', '/'),
+            ('view_id', '=', home.view_id.id),
+            ('is_published', '=', True),
+        ])
+        if duplicate_homes:
+            duplicate_homes.write({'is_published': False, 'website_indexed': False})
+            _logger.info('omc_website: unpublished duplicate homepage(s): %s.', duplicate_homes.ids)
 
 
 def post_init_hook(env):
@@ -158,6 +206,7 @@ def post_init_hook(env):
 
     # Our pages own these URLs (duplicates would also break canonical/hreflang).
     retire_odoo_default_pages(env)
+    setup_homepage(env)
 
     # This site has no blog.
     env['website.menu'].search([('url', 'like', '/blog')]).unlink()
