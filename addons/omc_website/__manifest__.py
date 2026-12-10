@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Odoo Mobile Client — Website',
-    'version': '19.0.2.1.0',
+    'version': '19.0.2.1.1',
     'category': 'Website',
     'summary': 'Marketing website and contact leads for Odoo Mobile Client (OMC)',
     'description': """

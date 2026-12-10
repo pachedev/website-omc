@@ -38,6 +38,38 @@ def setup_header_options(env):
                 view.with_context(website_id=website.id).write({'active': active})
 
 
+# Odoo's own pages that share a URL with ours: (Odoo page, our page, new URL).
+ODOO_DEFAULT_PAGES = [
+    ('website.homepage_page', 'omc_website.page_home', '/odoo-default-home'),
+    ('website.contactus_page', 'omc_website.page_contact', '/odoo-default-contactus'),
+    ('website.contactus_thanks', 'omc_website.page_contact_thanks', '/odoo-default-contactus-thank-you'),
+]
+# Odoo resets this one (not `noupdate`) on every update of `website`: our page
+# is tied to the site instead, and site pages are served before generic ones.
+PIN_TO_SITE = {'omc_website.page_contact_thanks'}
+
+
+def retire_odoo_default_pages(env):
+    """Move Odoo's default pages out of the way of ours.
+
+    They are not deleted: they are `noupdate` data, and deleting them also
+    deletes their XML ID, so the next update of `website` creates them again
+    and they win over our pages on the same URL. Kept unpublished, unindexed
+    and on another URL, updates leave them alone."""
+    website = env['website'].search([], limit=1)
+    for odoo_xmlid, our_xmlid, new_url in ODOO_DEFAULT_PAGES:
+        odoo_page = env.ref(odoo_xmlid, raise_if_not_found=False)
+        our_page = env.ref(our_xmlid, raise_if_not_found=False)
+        if not odoo_page or not our_page or odoo_page == our_page:
+            continue
+        if odoo_page.url == our_page.url or odoo_page.is_published:
+            odoo_page.write({'url': new_url, 'is_published': False, 'website_indexed': False})
+            _logger.info('omc_website: Odoo page %s moved to %s and unpublished.', odoo_xmlid, new_url)
+        if our_xmlid in PIN_TO_SITE and website and not our_page.website_id:
+            our_page.website_id = website
+            _logger.info('omc_website: page %s tied to website %s.', our_xmlid, website.id)
+
+
 def remove_duplicate_menus(env):
     """Keep one site menu per name and URL.
 
@@ -103,16 +135,8 @@ def post_init_hook(env):
 
     setup_header_options(env)
 
-    # Our pages own these URLs; drop the default/theme pages that shipped on
-    # them (duplicate URLs would also break canonical/hreflang resolution).
-    for url, xmlid in [
-        ('/', 'omc_website.page_home'),
-        ('/contactus-thank-you', 'omc_website.page_contact_thanks'),
-    ]:
-        page = env.ref(xmlid)
-        env['website.page'].search([
-            ('url', '=', url), ('id', '!=', page.id),
-        ]).unlink()
+    # Our pages own these URLs (duplicates would also break canonical/hreflang).
+    retire_odoo_default_pages(env)
 
     # This site has no blog.
     env['website.menu'].search([('url', 'like', '/blog')]).unlink()
